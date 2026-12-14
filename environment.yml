@@ -1,0 +1,14 @@
+name: hadean-clock
+channels: [conda-forge]
+dependencies:
+  - python=3.12.7
+  - nodejs=22
+  - make
+  - matplotlib=3.9.3
+  - pip
+  - pip:
+      - numpy==2.0.2
+      - scipy==1.14.1
+      - pandas==2.2.3
+      - networkx==3.4.2
+      - biopython==1.88

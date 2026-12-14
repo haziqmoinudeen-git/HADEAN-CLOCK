@@ -1,0 +1,44 @@
+log	command
+runs/EF_structure/B_GTPase/fit.log	iqtree -s aln -te ../topo -m LG+F+G4 -seed 127731 -keep-ident -pre fit -redo
+runs/EF_structure/C_core/fit.log	iqtree -s aln -te ../topo -m LG+F+G4 -seed 127731 -keep-ident -pre fit -redo
+runs/EF_structure/C_core_C20/fit.log	iqtree -s aln -te ../topo -m LG+C20+F+G4 -seed 127731 -keep-ident -pre fit -redo
+runs/EF_structure/C_terminal/fit.log	iqtree -s aln -te ../topo -m LG+F+G4 -seed 127731 -keep-ident -pre fit -redo
+runs/EF_structure/D_confident/fit.log	iqtree -s aln -te ../topo -m LG+F+G4 -seed 127731 -keep-ident -pre fit -redo
+runs/EF_structure/E_MAFFT50/fit.log	iqtree -s aln -te ../topo -m LG+F+G4 -seed 127731 -keep-ident -pre fit -redo
+runs/EF_structure/E_MAFFT80/fit.log	iqtree -s aln -te ../topo -m LG+F+G4 -seed 127731 -keep-ident -pre fit -redo
+runs/EF_structure/II_core/fit.log	iqtree -s aln -te ../topo -m LG+F+G4 -seed 127731 -keep-ident -pre fit -redo
+runs/EF_structure/II_only/fit.log	iqtree -s aln -te ../topo -m LG+F+G4 -seed 127731 -keep-ident -pre fit -redo
+runs/EF_structure/I_II_shared/fit.log	iqtree -s aln -te ../topo -m LG+F+G4 -seed 127731 -keep-ident -pre fit -redo
+runs/EF_structure/I_core/fit.log	iqtree -s aln -te ../topo -m LG+F+G4 -seed 127731 -keep-ident -pre fit -redo
+runs/EF_structure/core_complement/fit.log	iqtree -s aln -te ../topo -m LG+F+G4 -seed 127731 -keep-ident -pre fit -redo
+runs/EF_structure/drop_bin1/fit.log	iqtree -s aln -te ../topo -m LG+F+G4 -seed 127731 -keep-ident -pre fit -redo
+runs/EF_structure/drop_bin2/fit.log	iqtree -s aln -te ../topo -m LG+F+G4 -seed 127731 -keep-ident -pre fit -redo
+runs/EF_structure/drop_bin3/fit.log	iqtree -s aln -te ../topo -m LG+F+G4 -seed 127731 -keep-ident -pre fit -redo
+runs/EF_structure/drop_bin4/fit.log	iqtree -s aln -te ../topo -m LG+F+G4 -seed 127731 -keep-ident -pre fit -redo
+runs/EF_structure/drop_bin5/fit.log	iqtree -s aln -te ../topo -m LG+F+G4 -seed 127731 -keep-ident -pre fit -redo
+runs/EF_structure/drop_bin6/fit.log	iqtree -s aln -te ../topo -m LG+F+G4 -seed 127731 -keep-ident -pre fit -redo
+runs/EF_structure/high_occupancy/fit.log	iqtree -s aln -te ../topo -m LG+F+G4 -seed 127731 -keep-ident -pre fit -redo
+runs/EF_structure/through_II/fit.log	iqtree -s aln -te ../topo -m LG+F+G4 -seed 127731 -keep-ident -pre fit -redo
+runs/research2/ATP_LG/fit.log	iqtree -s ../../../data/atp2/V1_F1_vs7b_Set2_noXx_300-675_cd99_linsi_B30-h055.faa -m LG+F+G4 -seed 127731 -keep-ident -pre fit -redo -wsl -wsr -te ../../../data/atp2/V1_F1_vs7b_Set2_noXx_300-675_cd99_linsi_B30-h055.faa.treefile
+runs/research2/ATP_safe/fit.log	iqtree -s ../../../data/atp2/V1_F1_vs7b_Set2_noXx_300-675_cd99_linsi_B30-h055.faa -m LG+F+G4 -seed 127731 -keep-ident -pre fit -redo -wsl -wsr -safe -te ../../../data/atp2/V1_F1_vs7b_Set2_noXx_300-675_cd99_linsi_B30-h055.faa.treefile
+runs/research2/C10/fit.log	iqtree -s ../seq -m LG+C10+F+G4 -seed 127731 -keep-ident -pre fit -redo -wsl -wsr -te ../fixed
+runs/research2/C20fold0/fit.log	iqtree -s ../train0 -m LG+C20+F+G4 -seed 127731 -keep-ident -pre fit -redo -wsl -wsr -te ../fixed
+runs/research2/C20fold1/fit.log	iqtree -s ../train1 -m LG+C20+F+G4 -seed 127731 -keep-ident -pre fit -redo -wsl -wsr -te ../fixed
+runs/research2/C20fold2/fit.log	iqtree -s ../train2 -m LG+C20+F+G4 -seed 127731 -keep-ident -pre fit -redo -wsl -wsr -te ../fixed
+runs/research2/C40/fit.log	iqtree -s ../seq -m LG+C40+F+G4 -seed 127731 -keep-ident -pre fit -redo -wsl -wsr -te ../fixed
+runs/research2/C40fold0/fit.log	iqtree -s ../train0 -m LG+C40+F+G4 -seed 127731 -keep-ident -pre fit -redo -wsl -wsr -te ../fixed
+runs/research2/C40fold1/fit.log	iqtree -s ../train1 -m LG+C40+F+G4 -seed 127731 -keep-ident -pre fit -redo -wsl -wsr -te ../fixed
+runs/research2/C40fold2/fit.log	iqtree -s ../train2 -m LG+C40+F+G4 -seed 127731 -keep-ident -pre fit -redo -wsl -wsr -te ../fixed
+runs/research2/C60/fit.log	iqtree -s ../seq -m LG+C60+F+G4 -seed 127731 -keep-ident -pre fit -redo -wsl -wsr -te ../fixed
+runs/research2/C60fold0/fit.log	iqtree -s ../train0 -m LG+C60+F+G4 -seed 127731 -keep-ident -pre fit -redo -wsl -wsr -te ../fixed
+runs/research2/C60fold1/fit.log	iqtree -s ../train1 -m LG+C60+F+G4 -seed 127731 -keep-ident -pre fit -redo -wsl -wsr -te ../fixed
+runs/research2/C60fold2/fit.log	iqtree -s ../train2 -m LG+C60+F+G4 -seed 127731 -keep-ident -pre fit -redo -wsl -wsr -te ../fixed
+runs/research2/LGfold0/fit.log	iqtree -s ../train0 -m LG+F+G4 -seed 127731 -keep-ident -pre fit -redo -wsl -wsr -te ../fixed
+runs/research2/LGfold1/fit.log	iqtree -s ../train1 -m LG+F+G4 -seed 127731 -keep-ident -pre fit -redo -wsl -wsr -te ../fixed
+runs/research2/LGfold2/fit.log	iqtree -s ../train2 -m LG+F+G4 -seed 127731 -keep-ident -pre fit -redo -wsl -wsr -te ../fixed
+runs/research2/copies/fit.log	iqtree -s ../seq -m LG+F+G4 -seed 223401 -keep-ident -pre fit -redo -wsl -wsr -alrt 1000 -ninit 10 -ntop 3 -nbest 2 -n 12 -g ../copies.nwk
+runs/research2/free/fit.log	iqtree -s ../seq -m LG+F+G4 -seed 223401 -keep-ident -pre fit -redo -wsl -wsr -alrt 1000 -ninit 10 -ntop 3 -nbest 2 -n 12
+runs/research2/free2/fit.log	iqtree -s ../seq -m LG+F+G4 -seed 223402 -keep-ident -pre fit -redo -wsl -wsr -alrt 1000 -ninit 10 -ntop 3 -nbest 2 -n 12
+runs/research2/freeC20/fit.log	iqtree -s ../seq -m LG+C20+F+G4 -seed 127731 -keep-ident -pre fit -redo -wsl -wsr -te ../free/fit.treefile
+runs/research2/screen/fit.log	iqtree -s ../screen.fa -m LG+F+G4 -seed 127731 -keep-ident -pre fit -redo -wsl -wsr -te ../screen.nwk
+runs/research2/sides/fit.log	iqtree -s ../seq -m LG+F+G4 -seed 223401 -keep-ident -pre fit -redo -wsl -wsr -alrt 1000 -ninit 10 -ntop 3 -nbest 2 -n 12 -g ../sides.nwk

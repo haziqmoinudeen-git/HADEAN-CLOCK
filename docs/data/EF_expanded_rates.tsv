@@ -1,0 +1,15 @@
+event	clade	copy	distance	floor_draws
+Boreoeutheria	animal	1	5e-08	500
+Boreoeutheria	animal	2	0.0010702249491222372	164
+Amniota	animal	1	0.0021980869056480975	166
+Amniota	animal	2	0.005145687440021566	29
+Tetrapoda	animal	1	0.016849005241293173	0
+Tetrapoda	animal	2	0.013058421066194691	1
+Metazoa	animal	1	0.06449255390786274	0
+Metazoa	animal	2	0.07463410362549723	0
+Embryophyta	plant	1	0.03187000576301536	0
+Embryophyta	plant	2	0.030607942597251914	0
+monocot_eudicot	plant	1	0.017636567921629286	0
+monocot_eudicot	plant	2	0.017496048752222274	0
+Fungi	fungus	1	0.0602150740531013	0
+Fungi	fungus	2	0.08408498510369478	0

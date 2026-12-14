@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HADEAN CLOCK · Ancient protein divergence</title><link rel="stylesheet" href="style.css">
+<script defer src="ledger.js"></script><script defer src="clock.js"></script><script defer src="site.js"></script></head>
+<body><a class="skip" href="#main">Skip to evidence</a>
+<header><div class="wrap"><a href="#main"><img src="assets/mark.svg" width="320" alt="Hadean Clock"></a><nav><a href="#geometry">Theory</a><a href="#evidence">Molecules</a><a href="#explore">Chronology</a><a href="#data">Data</a><a href="#cite">Cite</a></nav></div></header>
+<main id="main">
+<div class="intro wrap"><p class="eyebrow">University College London　 /　 Research resource　 /　 v1.0.0-rc.1</p>
+<h1>Ancient protein divergence challenges a Hadean origin of life</h1>
+<p class="authors"><a href="#cite">Haziq Moinudeen¹,* &nbsp; Alp Duygu²</a></p>
+<p class="lead">Can ancient protein divergence be accommodated within the 130 million years between the proposed RNA World optimum at 4.33 Ga and a last universal common ancestor (LUCA) at 4.2 Ga?</p>
+<p>Under the predictively favoured C60 model, ancestral elongation-factor divergence reaches <strong>115.5%</strong> of the mean molecular distance accumulated subsequently. Fitting that divergence into 130 million years requires <strong>37.3-fold acceleration</strong> over the mean post-LUCA rate.</p>
+<p><em>Geological compatibility is not imposed upon the molecular analysis; it is the question under investigation.</em></p>
+
+<a class="go" href="#explore">Explore conditional ages ↓</a></div>
+<section id="geometry"><div class="wrap split"><aside>01　/　Temporal geometry</aside><article><h2>Temporal geometry and inference</h2>
+<p>Cross-bracing forces corresponding nodes to share an age. After merging those nodes, the remaining ages occupy an ordered region. Its volume changes as the root moves.</p>
+<div class="eq"><span>p<sub>eff</sub>(T) ∝ p₀(T) V(T)</span> <span>V(T) ∼ C T<sup>m</sup></span></div>
+<p>After direct LUCA calibration is withdrawn, <b id="power"></b> dimensions contribute to asymptotic scaling. Retaining that calibration gives a limiting power of zero. Temporal volume still accumulates within the calibrated interval.</p>
+<p>In the published braced configuration, the effective prior puts <b id="tail"></b> of its probability above 4.0 Ga for shared LUCA. The deposited concatenated independent log-normal analysis shifts the mean from <b id="shift"></b> Ga. Across four principal configurations, the deposited posterior means are 151–245 million years younger than the prior means.</p>
+<a href="assets/figure1.svg"><img style="width:100%" src="assets/figure1.svg" alt="Cross-braced ages, root medians and deposited LUCA ages"></a><a href="notes/Methods.md">Read the derivation and methods (Markdown) ↗</a></article></div></section>
+<section id="evidence"><div class="wrap split"><aside>02　/　Molecular evidence</aside><article><h2>Ancestral elongation-factor divergence</h2>
+<p>Among the five paralogue pairs, elongation factors (EF) have the greatest ancestral depth. We divide half the connecting distance D by the mean subsequent distance H across observed tips.</p>
+<div class="eq">ρ = D / (2H)</div>
+<table><caption>Observed EF · comparing fits on the same alignment</caption><thead><tr><th>Fit</th><th>Edge D</th><th>Path H</th><th>Depth ρ</th></tr></thead><tbody id="fits"></tbody></table>
+<p>Distances are substitutions per site. The fixed-tree LG site bootstrap gives a conditional 95% percentile range of <b id="boot"></b>. Across three matched folds, C60 improves held-out log likelihood over LG by 773.6 units and over C20 by <b id="gain"></b> units.</p>
+<a href="assets/figure2.svg"><img style="width:100%" src="assets/figure2.svg" alt="Family depths, profile fits and conditional rates"></a>
+<p><a href="data/validated_relative_evolutionary_depth.tsv">Five families</a> · <a href="data/EF_structure_fits.tsv">Structural tests</a> · <a href="data/EF_profile_CV.tsv">LG and C20</a> · <a href="data/EF_final_cv.tsv">C40 and C60</a></p>
+<h3>Molecular likelihood validation</h3>
+<p>Changing the terminal lengths of two entirely unobserved sequences leaves the exact likelihood unchanged. The <a href="data/perturbations.tsv">isolated perturbations</a> produce penalties of 9.68 × 10¹² and 1.17 × 10¹² log-likelihood units in the deposited quadratic approximation. The identified pathology warrants direct exact-likelihood validation of the published combined posterior. Our reconstruction of ancestral molecular divergence is independent of these approximate dating likelihoods.</p>
+<p>Separately, <a href="data/exact_approximate_likelihood_comparison.tsv">exact evaluation of 18 regenerated EF states</a> revealed errors of 1,331–6,709 log-likelihood units. We withdrew all six regenerated posterior chronologies.</p></article></div></section>
+<section class="lab" id="explore"><div class="wrap"><aside>03　/　Conditional chronology</aside><h2>Compatibility with planetary chronology</h2>
+<p>Granting a 4.2-Ga LUCA, tenfold acceleration over the C60 mean post-LUCA rate places the duplication at 4.685 Ga, before Solar System formation. Ten times the largest model-matched descendant upper resampling endpoint gives 4.882 Ga. The 130-million-year interval requires 52.4 times that endpoint.</p>
+<p>The multiplier <i>a</i> scales the mean post-LUCA rate H/L. The benchmark age B determines the available interval B − L. The external reference sets the denominator for the second rate comparison.</p>
+<div class="eq"><span>T = L (1 + ρ / a)</span> <span>q = D / [2(B − L)]</span></div>
+<div class="instrument"><form id="control"><label>Protein fit<select id="model"></select></label>
+<label>Assumed LUCA age L (Ga)<input id="age" type="number" min="0.01" step="any" value="4.2" required></label>
+<label>Ancestral multiplier a (× H/L)<input id="mult" type="number" min="0.001" step="any" value="1" required></label>
+<label>Benchmark B<select id="benchmark"><optgroup label="Formation references"><option value="CAI">Early Solar System solids · 4.5673 Ga</option><option value="Earth">Earth accretion reference · 4.54 Ga</option></optgroup><optgroup label="Model scenarios"><option value="habitability">Habitability scenario · 4.40 Ga</option><option value="RNA" selected>RNA World optimum · 4.33 Ga</option></optgroup></select></label>
+<label>External rate reference<select id="ref"><option value="matched">Matched upper endpoint</option><option value="native">Original LG upper endpoint</option><option value="manual">User-specified rate</option></select></label>
+<label>Reference rate (substitutions/site/Gyr)<input id="rate" type="number" step="any" min="0" required readonly></label>
+<button type="reset">Restore example</button></form>
+<div aria-live="polite"><small>Conditional duplication age</small><output id="answer"></output><div id="detail"></div><p id="scope"></p></div></div>
+<p>Rates are amino acid substitutions per site per Gyr. Each empirical endpoint is the largest individual 97.5th percentile across usable descendant contrasts. Whole-clade holdouts show limited rate transferability. These endpoints serve as benchmarks.</p></div></section>
+<section><div class="wrap split"><aside>Biological implications</aside><article><h2>Evolution before protein divergence</h2>
+<p>Elongation-factor diversification presupposes molecular heredity and coded protein synthesis. Reserving 50 million years for the emergence of these systems and the ancestral protein leaves 80 million years for divergence. Under C60, the required acceleration rises to <strong>60.6 times the mean post-LUCA rate</strong>.</p>
+<p>These requirements bear on the planetary context of early evolution, including hypotheses of panspermia.</p>
+<p><em>The question posed by ancient protein divergence may ultimately concern not only when life began, but where its earliest evolutionary history unfolded.</em></p></article></div></section>
+<section id="data"><div class="wrap split"><aside>04　/　Open data</aside><article><h2>Inspect the evidence</h2><p>In the local repository, run <code>make verify</code> and <code>make reproduce-tables</code>. No network connection is needed with prerequisites installed.</p>
+<p><a href="notes/Reproduce.md">Reproduction guide</a>　<a href="notes/Methods.md">Methods</a>　<a href="data/catalogue.tsv">Catalogue</a>　<a href="data/dictionary.tsv">Data dictionary</a></p>
+<label>Find a table<input id="search" type="search" placeholder="Try structural, simulation or C60"></label><div id="files"></div></article></div></section>
+<section id="cite"><div class="wrap split"><aside>05　/　Citation</aside><article><h2>Authors and contact</h2><p><strong>Haziq Moinudeen¹,*, Alp Duygu²</strong></p>
+<p>¹ UCL Elizabeth Garrett Anderson Institute for Women’s Health, 84–86 Chenies Mews, London WC1E 6HU, United Kingdom</p><p>² UCL Department of Chemistry, Christopher Ingold Building, 20 Gordon Street, London WC1H 0AJ, United Kingdom</p>
+<p>* Correspondence: <a href="mailto:haziq.moinudeen.25@ucl.ac.uk">haziq.moinudeen.25@ucl.ac.uk</a></p>
+<p>Moinudeen, H. &amp; Duygu, A. <i>HADEAN CLOCK</i>. Research software and source data, v1.0.0-rc.1. <a href="notes/CITATION.cff">Citation metadata</a> · <a href="notes/Rights.md">Licences and attribution</a></p></article></div></section></main></body></html>

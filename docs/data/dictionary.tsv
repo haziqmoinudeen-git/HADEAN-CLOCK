@@ -1,0 +1,347 @@
+file	column	definition	unit
+temporal_dimension_inventory.tsv	paml0	original internal node (zero-based)	index
+temporal_dimension_inventory.tsv	class0	collapsed driver (zero-based)	index
+temporal_dimension_inventory.tsv	parents0	comma-separated immediate parent classes	index
+temporal_dimension_inventory.tsv	published_cal	calibration present (1) or absent (empty)	indicator
+temporal_dimension_inventory.tsv	bounded_after_removal	in calibrated closure after withdrawal	flag
+temporal_dimension_inventory.tsv	scaling_after_removal	scales after withdrawal	flag
+analytical_vs_sampled_priors.tsv	lab	nominal root design	label
+analytical_vs_sampled_priors.tsv	m	asymptotic free-age dimensions	count
+analytical_vs_sampled_priors.tsv	q025	quantile at 2.5%	Ga
+analytical_vs_sampled_priors.tsv	q50	quantile at 50.0%	Ga
+analytical_vs_sampled_priors.tsv	q975	quantile at 97.5%	Ga
+analytical_vs_sampled_priors.tsv	obs025	sampled at 2.5%	Ga
+analytical_vs_sampled_priors.tsv	obs50	sampled at 50.0%	Ga
+analytical_vs_sampled_priors.tsv	obs975	sampled at 97.5%	Ga
+analytical_vs_sampled_priors.tsv	residual50	sample minus prediction	Ga
+root_age_volume_scaling.tsv	direct	direct LUCA calibration present	flag
+root_age_volume_scaling.tsv	T	fixed duplication age	Ga
+root_age_volume_scaling.tsv	m	asymptotic free-age dimensions	count
+root_age_volume_scaling.tsv	logV_plus_constant	log volume up to design constant	log units
+root_age_volume_scaling.tsv	m_eff	local log volume slope	dimensionless
+root_age_volume_scaling.tsv	MCSE	paired slope simulation SE	dimensionless
+root_age_volume_scaling.tsv	relative_SE_V	relative simulation SE of volume	dimensionless
+synthetic_tree_prior_validation.tsv	m	internal classes below root before bounding	count
+synthetic_tree_prior_validation.tsv	mode	calibration pattern	label
+synthetic_tree_prior_validation.tsv	seed	generator seed	index
+synthetic_tree_prior_validation.tsv	theory025	predicted at 2.5%	Ga
+synthetic_tree_prior_validation.tsv	theory50	predicted at 50.0%	Ga
+synthetic_tree_prior_validation.tsv	theory975	predicted at 97.5%	Ga
+synthetic_tree_prior_validation.tsv	sample025	stock PAML at 2.5%	Ga
+synthetic_tree_prior_validation.tsv	sample50	stock PAML at 50.0%	Ga
+synthetic_tree_prior_validation.tsv	sample975	stock PAML at 97.5%	Ga
+synthetic_tree_prior_validation.tsv	KS	maximum empirical CDF discrepancy	dimensionless
+synthetic_tree_prior_validation.tsv	meanMCSE	batch SE of sample mean	Ga
+prior_tail_integral.tsv	P_LUCA_le4	prior probability LUCA at most four Ga	dimensionless
+prior_tail_integral.tsv	SE	Monte Carlo SE of probability	dimensionless
+prior_tail_integral.tsv	batches	independent integrations	count
+prior_tail_integral.tsv	particles	particles per batch	count
+prior_tail_integral.tsv	first_seed	first batch seed	index
+isolated_prior_ablations.tsv	upper	root upper limit	Ga
+isolated_prior_ablations.tsv	luca_direct	direct LUCA density enabled	flag
+isolated_prior_ablations.tsv	drop0	driver removed (0 means none)	index
+isolated_prior_ablations.tsv	node0	zero-based measured driver	index
+isolated_prior_ablations.tsv	mean	mean of the measured quantity	Ga
+isolated_prior_ablations.tsv	q025	quantile at 2.5%	Ga
+isolated_prior_ablations.tsv	median	median of the measured quantity	Ga
+isolated_prior_ablations.tsv	q975	quantile at 97.5%	Ga
+isolated_prior_ablations.tsv	rhat	rank and folded split diagnostic	dimensionless
+isolated_prior_ablations.tsv	bulk	bulk effective draws	count
+isolated_prior_ablations.tsv	tail	tail effective draws	count
+cross_bracing_validation.tsv	run	historical run	label
+cross_bracing_validation.tsv	links	mirrored equalities	count
+cross_bracing_validation.tsv	max_difference	largest linked age difference	Ga
+cross_bracing_validation.tsv	samples	draws	count
+cross_bracing_validation.tsv	luca_pair	shared LUCA ages	flag
+cross_bracing_validation.tsv	luca_calibration	direct bound retained	flag
+sampler_quadrature_comparison.tsv	post	likelihood enabled (1) or prior only (0)	indicator
+sampler_quadrature_comparison.tsv	node_index	0 root or 1 shared age	index
+sampler_quadrature_comparison.tsv	mean_quad	mean for quad	Ga
+sampler_quadrature_comparison.tsv	mean_PAML	mean for PAML	Ga
+sampler_quadrature_comparison.tsv	mean_port	mean for port	Ga
+sampler_quadrature_comparison.tsv	median_quad	median for quad	Ga
+sampler_quadrature_comparison.tsv	median_PAML	median for PAML	Ga
+sampler_quadrature_comparison.tsv	median_port	median for port	Ga
+sampler_quadrature_comparison.tsv	KS	maximum empirical CDF discrepancy	dimensionless
+sampler_quadrature_comparison.tsv	MCSE_PAML	MCSE for PAML	Ga
+sampler_quadrature_comparison.tsv	MCSE_port	MCSE for port	Ga
+target_density_agreement.tsv	state	replayed vector key	label
+target_density_agreement.tsv	PAML_time	PAML log temporal density	log units
+target_density_agreement.tsv	PAML_rate	PAML log rate density	log units
+target_density_agreement.tsv	PAML_approx	PAML quadratic score	log units
+target_density_agreement.tsv	diff_time	PAML minus custom time	log units
+target_density_agreement.tsv	diff_rate	PAML minus custom rate	log units
+target_density_agreement.tsv	diff_approx	PAML minus custom quadratic	log units
+exact_approximate_likelihood_comparison.tsv	state	replayed vector key	label
+exact_approximate_likelihood_comparison.tsv	L2	Euclidean distance from optimum	aa substitutions/site
+exact_approximate_likelihood_comparison.tsv	max_b	largest branch	aa substitutions/site
+exact_approximate_likelihood_comparison.tsv	approximate_delta	quadratic change	log units
+exact_approximate_likelihood_comparison.tsv	exact_delta	full likelihood change from optimum	log units
+exact_approximate_likelihood_comparison.tsv	error	full change minus quadratic change	log units
+exact_approximate_likelihood_comparison.tsv	exact_MLE	optimum full log likelihood	log units
+EF_fixed_check.tsv	state	replayed vector key	label
+EF_fixed_check.tsv	CODEML	fixed CODEML score	log units
+EF_fixed_check.tsv	pruning	independent pruning score	log units
+EF_fixed_check.tsv	difference	CODEML minus pruning	log units
+validated_relative_evolutionary_depth.tsv	family	paralogue family	label
+validated_relative_evolutionary_depth.tsv	n	observations in row group	count
+validated_relative_evolutionary_depth.tsv	total	full connecting edge	aa substitutions/site
+validated_relative_evolutionary_depth.tsv	pre	half connecting edge	aa substitutions/site
+validated_relative_evolutionary_depth.tsv	post	mean path after LUCA	aa substitutions/site
+validated_relative_evolutionary_depth.tsv	rho	half edge divided by pooled path	dimensionless
+taxon_counts.tsv	family	paralogue family	label
+taxon_counts.tsv	copy	paralogue number	index
+taxon_counts.tsv	Archaea	archaeal tips	count
+taxon_counts.tsv	Bacteria	bacterial tips	count
+taxon_counts.tsv	Eukarya	nuclear eukaryotic tips	count
+taxon_counts.tsv	Organelle	organellar tips	count
+EF_substitution_model_sensitivity.tsv	model	fit or clock identifier	label
+EF_substitution_model_sensitivity.tsv	filter	sequence inclusion rule	label
+EF_substitution_model_sensitivity.tsv	tips	retained tips	count
+EF_substitution_model_sensitivity.tsv	sites	aligned columns	count
+EF_substitution_model_sensitivity.tsv	lnL	fitted log likelihood	log units
+EF_substitution_model_sensitivity.tsv	pre_total	full connecting edge	aa substitutions/site
+EF_substitution_model_sensitivity.tsv	post	mean path after LUCA	aa substitutions/site
+EF_substitution_model_sensitivity.tsv	rho	half edge divided by pooled path	dimensionless
+EF_substitution_model_sensitivity.tsv	mean1	copy 1 mean path	aa substitutions/site
+EF_substitution_model_sensitivity.tsv	mean2	copy 2 mean path	aa substitutions/site
+EF_substitution_model_sensitivity.tsv	program	software	label
+EF_models2.tsv	fit	fit identifier	label
+EF_models2.tsv	lnL	fitted log likelihood	log units
+EF_models2.tsv	alpha	gamma site shape	dimensionless
+EF_models2.tsv	edge	connecting edge	aa substitutions/site
+EF_models2.tsv	post	mean path after LUCA	aa substitutions/site
+EF_models2.tsv	rho	half edge divided by pooled path	dimensionless
+EF_models2.tsv	copy1	copy 1 mean path	aa substitutions/site
+EF_models2.tsv	copy2	copy 2 mean path	aa substitutions/site
+EF_structure_fits.tsv	subset	mask	label
+EF_structure_fits.tsv	model	fit or clock identifier	label
+EF_structure_fits.tsv	tips	retained tips	count
+EF_structure_fits.tsv	sites	aligned columns	count
+EF_structure_fits.tsv	lnL	fitted log likelihood	log units
+EF_structure_fits.tsv	pre_total	full connecting edge	aa substitutions/site
+EF_structure_fits.tsv	post	mean path after LUCA	aa substitutions/site
+EF_structure_fits.tsv	rho	half edge divided by pooled path	dimensionless
+EF_structure_fits.tsv	mean1	copy 1 mean path	aa substitutions/site
+EF_structure_fits.tsv	mean2	copy 2 mean path	aa substitutions/site
+EF_structure_map.tsv	site	one-based alignment column	index
+EF_structure_map.tsv	tu_pos	EF-Tu representative residue	index
+EF_structure_map.tsv	g_pos	EF-G representative residue	index
+EF_structure_map.tsv	tu_support	Tu residue mapping fraction	dimensionless
+EF_structure_map.tsv	g_support	G residue mapping fraction	dimensionless
+EF_structure_map.tsv	tu_occ	Tu occupancy fraction	dimensionless
+EF_structure_map.tsv	g_occ	G occupancy fraction	dimensionless
+EF_structure_map.tsv	B_GTPase	GTPase mask	flag
+EF_structure_map.tsv	C_core	structural core mask	flag
+EF_structure_map.tsv	D_confident	high confidence mask	flag
+EF_decoy_sensitivity.tsv	excluded	omitted candidate IDs	label
+EF_decoy_sensitivity.tsv	n	observations in row group	count
+EF_decoy_sensitivity.tsv	edge	connecting edge	aa substitutions/site
+EF_decoy_sensitivity.tsv	post	mean path after LUCA	aa substitutions/site
+EF_decoy_sensitivity.tsv	rho	half edge divided by pooled path	dimensionless
+EF_decoy_sensitivity.tsv	mean1	copy 1 mean path	aa substitutions/site
+EF_decoy_sensitivity.tsv	mean2	copy 2 mean path	aa substitutions/site
+EF_topology_splits.tsv	fit	fit identifier	label
+EF_topology_splits.tsv	target	split under test	label
+EF_topology_splits.tsv	discordant	taxa differing from target split	count
+EF_topology_splits.tsv	support	SH-aLRT split support	%
+EF_topology_splits.tsv	length	split edge	aa substitutions/site
+EF_profile_CV.tsv	fit	fit identifier	label
+EF_profile_CV.tsv	fold	held-out fold (−1 full)	index
+EF_profile_CV.tsv	test_n	held-out sites	count
+EF_profile_CV.tsv	IQ_train	IQ-TREE training score	log units
+EF_profile_CV.tsv	recomputed_train	pruning training score	log units
+EF_profile_CV.tsv	test_lnL	held-out log score	log units
+EF_final_cv.tsv	C	profile component count	count
+EF_final_cv.tsv	fold	held-out fold (−1 full)	index
+EF_final_cv.tsv	train	training log score	log units
+EF_final_cv.tsv	recomputed	training score via pruning	log units
+EF_final_cv.tsv	test	held-out log score	log units
+EF_final_cv.tsv	gain_over_C20	test gain over C20	log units
+EF_final_cv.tsv	wins	held-out sites favouring larger model	count
+EF_edge_slice.tsv	model	fit or clock identifier	label
+EF_edge_slice.tsv	b	grid edge	aa substitutions/site
+EF_edge_slice.tsv	lnL	fitted log likelihood	log units
+EF_edge_slice.tsv	delta	log likelihood relative to grid maximum	log units
+EF_bootstrap_summary2.tsv	metric	measured quantity	label
+EF_bootstrap_summary2.tsv	n	observations in row group	count
+EF_bootstrap_summary2.tsv	mean	mean of the measured quantity	per metric (see caption key)
+EF_bootstrap_summary2.tsv	sd	sample standard deviation	per metric (see caption key)
+EF_bootstrap_summary2.tsv	p025	percentile at 2.5%	per metric (see caption key)
+EF_bootstrap_summary2.tsv	median	median of the measured quantity	per metric (see caption key)
+EF_bootstrap_summary2.tsv	p975	percentile at 97.5%	per metric (see caption key)
+EF_bootstrap_summary2.tsv	mcse_low	simulation SE of lower endpoint	per metric (see caption key)
+EF_bootstrap_summary2.tsv	mcse_high	simulation SE of upper endpoint	per metric (see caption key)
+EF_bootstrap_summary2.tsv	pre_post_cov	covariance of total connecting edge and mean tip path	(aa substitutions/site)²
+EF_additional_summary.tsv	scenario	generating or sampling treatment	label
+EF_additional_summary.tsv	n	observations in row group	count
+EF_additional_summary.tsv	median	median of the measured quantity	ratio
+EF_additional_summary.tsv	p025	percentile at 2.5%	ratio
+EF_additional_summary.tsv	p975	percentile at 97.5%	ratio
+EF_additional_summary.tsv	p95	percentile at 95.0%	ratio
+EF_additional_summary.tsv	p99	percentile at 99.0%	ratio
+EF_additional_summary.tsv	max	max of the measured quantity	ratio
+EF_additional_summary.tsv	sd	sample standard deviation	ratio
+final_simulation_audit.tsv	scenario	generating or sampling treatment	label
+final_simulation_audit.tsv	threshold	depth cutoff	dimensionless
+final_simulation_audit.tsv	k	strict exceedances	count
+final_simulation_audit.tsv	n	observations in row group	count
+final_simulation_audit.tsv	low	lower exact probability limit	dimensionless
+final_simulation_audit.tsv	high	upper exact probability limit	dimensionless
+selection_max.tsv	replicate	paired trial	index
+selection_max.tsv	1	depth of partition 1 in deposited order	ratio
+selection_max.tsv	3	depth of partition 3 in deposited order	ratio
+selection_max.tsv	4	depth of partition 4 in deposited order	ratio
+selection_max.tsv	5	depth of partition 5 in deposited order	ratio
+selection_max.tsv	2	depth of partition 2 in deposited order	ratio
+selection_max.tsv	max	max of the measured quantity	ratio
+ATP_independent.tsv	tree	external tree	label
+ATP_independent.tsv	n	observations in row group	count
+ATP_independent.tsv	edge	connecting edge	aa substitutions/site
+ATP_independent.tsv	post	mean path after LUCA	aa substitutions/site
+ATP_independent.tsv	rho	half edge divided by pooled path	dimensionless
+ATP_independent.tsv	conditional42	equal rates and 4.2 Ga LUCA	Ga
+EF_expanded_rates.tsv	event	working divergence	label
+EF_expanded_rates.tsv	clade	training group	label
+EF_expanded_rates.tsv	copy	paralogue number	index
+EF_expanded_rates.tsv	distance	half mean between-side distance	aa substitutions/site
+EF_expanded_rates.tsv	floor_draws	draws at grid minimum	count
+final_rate_model_validation.tsv	held	excluded clade	label
+final_rate_model_validation.tsv	event	working divergence	label
+final_rate_model_validation.tsv	copy	paralogue number	index
+final_rate_model_validation.tsv	model	fit or clock identifier	label
+final_rate_model_validation.tsv	median_age	held-out point prediction	Ga
+final_rate_model_validation.tsv	inside	median meets working window	flag
+final_rate_model_validation.tsv	log_window_mass	log predictive window probability	log units
+final_rate_model_validation.tsv	p_meet_min	probability of meeting minimum	dimensionless
+matched_events.tsv	model	fit or clock identifier	label
+matched_events.tsv	sites	aligned columns	count
+matched_events.tsv	alpha	gamma site shape	dimensionless
+matched_events.tsv	event	working divergence	label
+matched_events.tsv	copy	paralogue number	index
+matched_events.tsv	halfpath	half mean pair path	aa substitutions/site
+matched_events.tsv	rate	descendant estimate	aa substitutions/site/Gyr
+matched_events.tsv	q025	quantile at 2.5%	aa substitutions/site/Gyr
+matched_events.tsv	q975	quantile at 97.5%	aa substitutions/site/Gyr
+matched_events.tsv	floors	draws at grid minimum	count
+matched_events.tsv	usable	contrast contains information	flag
+matched_summary.tsv	model	fit or clock identifier	label
+matched_summary.tsv	n	observations in row group	count
+matched_summary.tsv	median	median of the measured quantity	aa substitutions/site/Gyr
+matched_summary.tsv	p95	percentile at 95.0%	aa substitutions/site/Gyr
+matched_summary.tsv	max	max of the measured quantity	aa substitutions/site/Gyr
+matched_summary.tsv	max_q975	largest individual upper endpoint	aa substitutions/site/Gyr
+eigen_threshold_parameter_grid.tsv	nt	master length	nt
+eigen_threshold_parameter_grid.tsv	sigma	master replication advantage	dimensionless
+eigen_threshold_parameter_grid.tsv	mu	per nucleotide error probability	error/nt/cycle
+eigen_threshold_parameter_grid.tsv	approx	log advantage divided by length	error/nt/cycle
+eigen_threshold_parameter_grid.tsv	any_hit	probability of at least one codon error	dimensionless
+eigen_threshold_parameter_grid.tsv	sense_change	probability of changed sense residue	dimensionless
+eigen_generation_time_grid.tsv	nt	master length	nt
+eigen_generation_time_grid.tsv	sigma	master replication advantage	dimensionless
+eigen_generation_time_grid.tsv	mu	single-peak error threshold	error/nt/cycle
+eigen_generation_time_grid.tsv	cycle	generation interval scenario	label
+eigen_generation_time_grid.tsv	any_Gyr	any-hit opportunity	aa substitutions/site/Gyr
+eigen_generation_time_grid.tsv	sense_Gyr	sense-change opportunity	aa substitutions/site/Gyr
+neutral_substitution_ceiling.tsv	source	source panel	label
+neutral_substitution_ceiling.tsv	cycle	generation interval scenario	label
+neutral_substitution_ceiling.tsv	mu	per nucleotide error probability	error/nt/cycle
+neutral_substitution_ceiling.tsv	mobile	eligible site fraction	dimensionless
+neutral_substitution_ceiling.tsv	any_Gyr	any-hit opportunity	aa substitutions/site/Gyr
+neutral_substitution_ceiling.tsv	mobile_sense_Gyr	mobile sense-change opportunity	aa substitutions/site/Gyr
+joint_biophysical_constraints.tsv	L	genome size	nt
+joint_biophysical_constraints.tsv	mu	per nucleotide error probability	error/nt/cycle
+joint_biophysical_constraints.tsv	B	offspring multiplier	dimensionless
+joint_biophysical_constraints.tsv	lethal_nt	lethal target size	nt
+joint_biophysical_constraints.tsv	cycle	generation interval scenario	label
+joint_biophysical_constraints.tsv	N	population size	count
+joint_biophysical_constraints.tsv	supply_W	available power	W
+joint_biophysical_constraints.tsv	need_W	required power	W
+joint_biophysical_constraints.tsv	viable_output	expected viable output	dimensionless
+joint_biophysical_constraints.tsv	passes	power and viability tests passed	flag
+joint_biophysical_constraints.tsv	mobile_sense_Gyr	mobile sense-change opportunity	aa substitutions/site/Gyr
+04_CHRONOLOGICAL_RESULTS.tsv	fit	fit identifier	label
+04_CHRONOLOGICAL_RESULTS.tsv	D	connecting edge	aa substitutions/site
+04_CHRONOLOGICAL_RESULTS.tsv	mean_pre	half connecting edge	aa substitutions/site
+04_CHRONOLOGICAL_RESULTS.tsv	mean_post	pooled mean tip path	aa substitutions/site
+04_CHRONOLOGICAL_RESULTS.tsv	rho	half edge divided by pooled path	dimensionless
+04_CHRONOLOGICAL_RESULTS.tsv	LUCA_Ga	assigned LUCA age	Ga
+04_CHRONOLOGICAL_RESULTS.tsv	post_rate	post path divided by LUCA age	aa substitutions/site/Gyr
+04_CHRONOLOGICAL_RESULTS.tsv	age_Ga_x1	duplication age at 1 times post rate	Ga
+04_CHRONOLOGICAL_RESULTS.tsv	age_Ga_x2	duplication age at 2 times post rate	Ga
+04_CHRONOLOGICAL_RESULTS.tsv	age_Ga_x5	duplication age at 5 times post rate	Ga
+04_CHRONOLOGICAL_RESULTS.tsv	age_Ga_x10	duplication age at 10 times post rate	Ga
+04_CHRONOLOGICAL_RESULTS.tsv	age_Ga_x15	duplication age at 15 times post rate	Ga
+04_CHRONOLOGICAL_RESULTS.tsv	age_Ga_x20	duplication age at 20 times post rate	Ga
+04_CHRONOLOGICAL_RESULTS.tsv	age_Ga_x30	duplication age at 30 times post rate	Ga
+04_CHRONOLOGICAL_RESULTS.tsv	age_Ga_x40	duplication age at 40 times post rate	Ga
+04_CHRONOLOGICAL_RESULTS.tsv	age_Ga_x50	duplication age at 50 times post rate	Ga
+04_CHRONOLOGICAL_RESULTS.tsv	age_Ga_x100	duplication age at 100 times post rate	Ga
+04_CHRONOLOGICAL_RESULTS.tsv	required_rate_CAI	minimum ancestral mean for CAI	aa substitutions/site/Gyr
+04_CHRONOLOGICAL_RESULTS.tsv	required_rate_Earth	minimum ancestral mean for Earth	aa substitutions/site/Gyr
+04_CHRONOLOGICAL_RESULTS.tsv	required_rate_habitability	minimum ancestral mean for habitability	aa substitutions/site/Gyr
+04_CHRONOLOGICAL_RESULTS.tsv	required_rate_RNA	minimum ancestral mean for RNA	aa substitutions/site/Gyr
+05_RATE_COMPARISONS.tsv	fit	fit identifier	label
+05_RATE_COMPARISONS.tsv	benchmark	external comparison	label
+05_RATE_COMPARISONS.tsv	LUCA_Ga	assigned LUCA age	Ga
+05_RATE_COMPARISONS.tsv	benchmark_Ga	external reference	Ga
+05_RATE_COMPARISONS.tsv	available_Gyr	benchmark minus assigned LUCA	Gyr
+05_RATE_COMPARISONS.tsv	required_rate	minimum ancestral mean for row benchmark	aa substitutions/site/Gyr
+05_RATE_COMPARISONS.tsv	post_rate	post path divided by LUCA age	aa substitutions/site/Gyr
+05_RATE_COMPARISONS.tsv	fold_post	required rate divided by internal post rate	dimensionless
+05_RATE_COMPARISONS.tsv	original_median	fixed LG median	aa substitutions/site/Gyr
+05_RATE_COMPARISONS.tsv	fold_original_median	required rate divided by fixed LG median	fold
+05_RATE_COMPARISONS.tsv	original_p95	fixed LG 95th percentile	aa substitutions/site/Gyr
+05_RATE_COMPARISONS.tsv	fold_original_p95	required rate divided by fixed LG 95th percentile	fold
+05_RATE_COMPARISONS.tsv	original_max	fixed LG largest central estimate	aa substitutions/site/Gyr
+05_RATE_COMPARISONS.tsv	fold_original_max	required rate divided by fixed LG largest central estimate	fold
+05_RATE_COMPARISONS.tsv	original_max_q975	fixed LG largest individual upper endpoint	aa substitutions/site/Gyr
+05_RATE_COMPARISONS.tsv	fold_original_max_q975	required rate divided by fixed LG largest individual upper endpoint	fold
+05_RATE_COMPARISONS.tsv	matched_median	same fitted kernel median	aa substitutions/site/Gyr
+05_RATE_COMPARISONS.tsv	fold_matched_median	required rate divided by same fitted kernel median	fold
+05_RATE_COMPARISONS.tsv	matched_p95	same fitted kernel 95th percentile	aa substitutions/site/Gyr
+05_RATE_COMPARISONS.tsv	fold_matched_p95	required rate divided by same fitted kernel 95th percentile	fold
+05_RATE_COMPARISONS.tsv	matched_max	same fitted kernel largest central estimate	aa substitutions/site/Gyr
+05_RATE_COMPARISONS.tsv	fold_matched_max	required rate divided by same fitted kernel largest central estimate	fold
+05_RATE_COMPARISONS.tsv	matched_max_q975	same fitted kernel largest individual upper endpoint	aa substitutions/site/Gyr
+05_RATE_COMPARISONS.tsv	fold_matched_max_q975	required rate divided by same fitted kernel largest individual upper endpoint	fold
+bootstrap_chronology.tsv	resampling	bootstrap design	label
+bootstrap_chronology.tsv	fit	fit identifier	label
+bootstrap_chronology.tsv	LUCA_Ga	assigned LUCA age	Ga
+bootstrap_chronology.tsv	benchmark	external comparison	label
+bootstrap_chronology.tsv	metric	measured quantity	label
+bootstrap_chronology.tsv	q025	quantile at 2.5%	per metric (see caption key)
+bootstrap_chronology.tsv	median	median of the measured quantity	per metric (see caption key)
+bootstrap_chronology.tsv	q975	quantile at 97.5%	per metric (see caption key)
+pilot_bound_checks.tsv	run	historical run	label
+pilot_bound_checks.tsv	rows	states monitored	count
+pilot_bound_checks.tsv	outside	states violating windows	count
+perturbations.tsv	partition	one-based family number	index
+perturbations.tsv	dominant_branch_1based	perturbed BV coordinate	index
+perturbations.tsv	MLE	stored optimum	aa substitutions/site
+perturbations.tsv	proposed	trial length	aa substitutions/site
+perturbations.tsv	transformed_Hii	diagonal curvature on transformed scale	log units per squared transformed unit
+perturbations.tsv	python_lnL	relative quadratic log likelihood	log units
+EF_identity.tsv	copy	paralogue copy	index
+EF_identity.tsv	distance	endpoint-to-tip path	substitutions/site
+EF_identity.tsv	occupancy	observed site fraction	fraction
+EF_magnitude_draws.tsv	seed	random seed	integer
+EF_magnitude_draws.tsv	scenario	generating or resampling treatment	label
+EF_magnitude_draws.tsv	true_pre	generating ancestral quantity	see expanded_sim.py
+EF_magnitude_draws.tsv	true_post	generating descendant quantity	see expanded_sim.py
+EF_magnitude_draws.tsv	pre	total connecting edge	substitutions/site
+EF_magnitude_draws.tsv	post	mean descendant distance	substitutions/site
+EF_magnitude_draws.tsv	rho	half edge / mean subsequent distance	ratio
+EF_magnitude_draws.tsv	luca	assigned crown age	Ga
+EF_magnitude_draws.tsv	dup	assigned duplication age	Ga
+EF_magnitude_draws.tsv	post_rate	descendant rate	substitutions/site/Gyr
+EF_magnitude_draws.tsv	pre_rate	ancestral rate	substitutions/site/Gyr
+EF_additional.tsv	scenario	generating or resampling treatment	label
+EF_additional.tsv	seed	random seed	integer
+EF_additional.tsv	pre	total connecting edge	substitutions/site
+EF_additional.tsv	post	mean descendant distance	substitutions/site
+EF_additional.tsv	rho	half edge / mean subsequent distance	ratio
+EF_bootstrap_expanded.tsv	seed	random seed	integer
+EF_bootstrap_expanded.tsv	pre_total	total connecting edge	substitutions/site
+EF_bootstrap_expanded.tsv	post	mean descendant distance	substitutions/site
+EF_bootstrap_expanded.tsv	rho	half edge / mean subsequent distance	ratio

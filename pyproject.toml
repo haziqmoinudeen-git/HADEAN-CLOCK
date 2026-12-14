@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "hadean-clock"
+version = "1.0.0rc1"
+requires-python = ">=3.12"
+authors = [{name="Haziq Moinudeen",email="haziq.moinudeen.25@ucl.ac.uk"},{name="Alp Duygu"}]
+description = "Mathematical and computational foundations of pre-LUCA evolutionary chronology"
+license = {file="LICENSE"}
+[tool.setuptools.packages.find]
+where=["src"]

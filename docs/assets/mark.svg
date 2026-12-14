@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 136" role="img" aria-labelledby="name">
+<title id="name">Hadean Clock</title>
+<rect width="1050" height="136" fill="#112e32"/>
+<g fill="none" stroke="#83dfc2" stroke-width="3">
+<path d="M25 30H54V106H25M54 68H119M148 30H119V106H148M33 23V37H25M140 99V113H148"/>
+<circle cx="54" cy="68" r="6" fill="#83dfc2"/><circle cx="119" cy="68" r="6" fill="#83dfc2"/>
+</g><text x="188" y="89" font-family="Georgia,serif" font-size="65" letter-spacing="9" fill="#fcfaf5">HADEAN CLOCK</text>
+<path stroke="#83dfc2" d="M895 68h126m-126-12v24m21-18v12m21-12v12m21-18v24m21-18v12m21-12v12m21-18v24"/></svg>

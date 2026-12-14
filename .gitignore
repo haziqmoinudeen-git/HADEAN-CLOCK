@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+.cache/
+*.egg-info/
+dist/
+build/
+local-inputs/
+work/
+~$*
+.DS_Store

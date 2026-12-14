@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Cite HADEAN CLOCK by Haziq Moinudeen and Alp Duygu, including the software version, alongside Ancient protein divergence challenges a Hadean origin of life."
+title: "HADEAN CLOCK"
+type: software
+version: "1.0.0-rc.1"
+authors:
+  - given-names: Haziq
+    family-names: Moinudeen
+    email: haziq.moinudeen.25@ucl.ac.uk
+    affiliation: "UCL Elizabeth Garrett Anderson Institute for Women’s Health, 84–86 Chenies Mews, London WC1E 6HU, United Kingdom"
+  - given-names: Alp
+    family-names: Duygu
+    affiliation: "UCL Department of Chemistry, Christopher Ingold Building, 20 Gordon Street, London WC1H 0AJ, United Kingdom"
+contact:
+  - given-names: Haziq
+    family-names: Moinudeen
+    email: haziq.moinudeen.25@ucl.ac.uk
+license: MIT
+license-url: https://opensource.org/license/mit
+abstract: "HADEAN CLOCK analyses cross-braced temporal priors, molecular dating likelihoods and ancient protein divergence. Granting a 4.2-Ga LUCA, the C60 elongation-factor distance requires a 37.3-fold acceleration over the mean post-LUCA rate within the proposed 130-million-year RNA World–LUCA interval."

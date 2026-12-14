@@ -1,0 +1,13 @@
+family	copy	Archaea	Bacteria	Eukarya	Organelle
+ATP_synthase	1	27	32	23	18
+ATP_synthase	2	26	30	23	31
+EF_Tu_G	1	26	35	17	25
+EF_Tu_G	2	25	35	24	10
+LeuRS_ValRS	1	17	25	5	0
+LeuRS_ValRS	2	26	32	0	32
+SRP_SR	1	19	25	17	0
+SRP_SR	2	18	27	18	5
+TyrRS_TrpRS	1	27	32	22	7
+TyrRS_TrpRS	2	26	36	10	0
+concat5_5parts	1	30	36	26	29
+concat5_5parts	2	29	37	26	33

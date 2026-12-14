@@ -1,0 +1,13 @@
+component	version	scope
+CPython	3.12.7	historical and local verification
+NumPy	2.0.2	historical arrays
+SciPy	1.14.1	integration and statistics
+pandas	2.2.3	historical tables
+Biopython	1.88	tree and sequence processing
+NetworkX	3.4.2	historical DAG analysis
+PAML	4.10.7	CODEML and MCMCtree
+IQ-TREE	1.6.12	Linux x86-64 serial fits
+MAFFT	7.453	alternative alignment
+TM-align	20190822	structures
+Node.js	16.20.2	local parity testing
+openpyxl	3.1.5	workbook
