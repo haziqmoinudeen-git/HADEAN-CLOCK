@@ -1,5 +1,7 @@
 # Reproducing HADEAN CLOCK
 
+The archived code and data for v1.0.0 are available on [Zenodo (10.5281/zenodo.25213333)](https://doi.org/10.5281/zenodo.25213333). Use the [tagged source](https://github.com/haziqmoinudeen-git/HADEAN-CLOCK/tree/v1.0.0) to reproduce this version.
+
 Run from the repository root on Linux with Python 3.12, Node.js 16 or newer, GNU Make and sha256sum. The optional scientific dependencies are listed in environment.yml.
 
 - `make verify` checks file integrity, recomputes numerical summaries, tests analytical predictions and compares the interactive calculator with Python offline.

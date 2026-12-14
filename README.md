@@ -4,7 +4,9 @@
 
 # Ancient protein divergence challenges a Hadean origin of life
 
-**Research software and source data**  ·  v1.0.0-rc.1
+**Research software and source data**  ·  v1.0.0
+
+[![Zenodo DOI 10.5281/zenodo.25213333](https://zenodo.org/badge/DOI/10.5281/zenodo.25213333.svg)](https://doi.org/10.5281/zenodo.25213333)　[Project website](https://haziqmoinudeen-git.github.io/HADEAN-CLOCK/)
 
 **Haziq Moinudeen¹,\*, Alp Duygu²**
 
@@ -106,8 +108,12 @@ make reproduce-tables
 
 Open the [interactive chronology explorer](docs/index.html) locally. See the [reproduction guide](REPRODUCE.md), [data dictionary](docs/data/dictionary.tsv), [upstream inputs](data/manifests/inputs.tsv) and [software versions](provenance/software_manifest.tsv).
 
+## Data and code availability
+
+The [HADEAN CLOCK repository](https://github.com/haziqmoinudeen-git/HADEAN-CLOCK) contains the code, derivations, workflows, numerical results and validation framework. [Zenodo archives version 1.0.0](https://doi.org/10.5281/zenodo.25213333) under DOI **10.5281/zenodo.25213333**. Original dating inputs and chronological summaries are available from [Moody et al. (2024)](https://github.com/sabifo4/LUCA-divtimes).
+
 ## Citation, contact and licensing
 
-Moinudeen, H. & Duygu, A. *HADEAN CLOCK*. Research software and supporting numerical evidence, v1.0.0-rc.1. [Citation metadata](CITATION.cff). Contact [Haziq Moinudeen](mailto:haziq.moinudeen.25@ucl.ac.uk).
+Moinudeen, H. & Duygu, A. *HADEAN CLOCK*. Research software and supporting numerical evidence, v1.0.0. [Citation metadata](CITATION.cff). Contact [Haziq Moinudeen](mailto:haziq.moinudeen.25@ucl.ac.uk).
 
 Proposed licences cover original code (MIT), scientific documentation (CC BY 4.0) and eligible numerical results (CC0). [Rights and third-party terms](THIRD_PARTY_NOTICES.md).
