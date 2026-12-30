@@ -1,0 +1,10 @@
+pair	tier	decision	evidence
+EF-Tu/G	I	focal	independent copy split and conserved GTPase
+SRP/receptor	I	comparative	distinct targeting GTPases
+TyrRS/TrpRS	I	comparative	class Ic common core
+LeuRS/ValRS	I	comparative	class Ia common core
+ATP synthase alpha/beta	I	comparative	independent catalytic split
+Expanded ATP catalytic pair	II	context	Mahendrarajah catalytic split counted once across sampling panels
+HisA / HisF	III	defer	Fani 1994 shared origin supported but two LUCA proxies unvalidated
+CPS tandem domains	III	defer	Lawson 1996 internal duplication requires matching domain boundaries
+Asp / Orn transcarbamylase	III	defer	Zhaxybayeva screen lacks verified common paths here

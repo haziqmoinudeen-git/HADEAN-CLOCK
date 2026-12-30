@@ -1,0 +1,9 @@
+external/
+__pycache__/
+*.pyc
+.venv/
+00_DISCOVERY/RESEARCH_INVENTORY.tsv
+00_DISCOVERY/archive.txt
+.~lock*
+.DS_Store
+*.zip

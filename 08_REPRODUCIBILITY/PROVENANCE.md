@@ -1,0 +1,5 @@
+# Source correspondence
+
+RECOVERY_MAP.tsv supplies the exact tree and archived numerical sources. ARTIFACT_PROVENANCE.tsv classifies each data product by archival recovery, fresh calculation or document compilation. Reused historical fit preparation is described in S6–S12. In S13, S14 and S21 the LG model is the newly refitted LG arm. For paired family evidence use S2 and S23. C20 in the EF rows refers to the same model as the LG+C20 arm in the comparative fits. Data S16 is an earlier derived summary of the independent sample. S18–S19 include the diagnostic concatenation to recover historical weighting discrepancies. All ages in master files use Ma, except that required times and delays use Myr. A positive R does not place a date without the rate assumption.
+
+The historical scientific baseline is the HADEAN CLOCK software [pinned public snapshot](https://github.com/haziqmoinudeen-git/HADEAN-CLOCK/tree/89bf799994f27be10b1f0e46715a1d5ff2224b88). Derived measurements are published under the authors' existing permissions. Scripts for record-level replay use IQ-TREE where required; make validate has no computational dependency on any other repository.

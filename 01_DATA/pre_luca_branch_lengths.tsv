@@ -1,0 +1,7 @@
+family	source	d_pre_total_subs_per_site	d_pre_mean_subs_per_site	root_position_note
+ATP_synthase	CODEML_LG+F+G4_in_p1.BV	0.605095	0.302548	d1+d2 identifiable; split arbitrary (midpoint)
+EF_Tu_G	CODEML_LG+F+G4_in_p2.BV	1.685042	0.842521	d1+d2 identifiable; split arbitrary (midpoint)
+LeuRS_ValRS	CODEML_LG+F+G4_in_p3.BV	0.216209	0.108105	d1+d2 identifiable; split arbitrary (midpoint)
+SRP_SR	CODEML_LG+F+G4_in_p4.BV	0.403519	0.20176	d1+d2 identifiable; split arbitrary (midpoint)
+TyrRS_TrpRS	CODEML_LG+F+G4_in_p5.BV	0.593131	0.296565	d1+d2 identifiable; split arbitrary (midpoint)
+concat5_5parts	IQTREE_LG+C20+F+G4_rooted	0.774687	0.387343	d1+d2 identifiable; split arbitrary (midpoint)

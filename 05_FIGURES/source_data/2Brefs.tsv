@@ -1,0 +1,6 @@
+study	year	lineage	quantity	baseline	fold	reported_pm	interval	method	DOI	comparison	qualification
+Itoh et al.	2002	Buchnera	amino acid	E. coli	2.01	0.04	shared split to present	orthologue paths Table 2	10.1073/pnas.192449699	AA paths	different families and temporal reference
+Itoh et al.	2002	Reclinomonas mitochondrion	amino acid	Rickettsia	2.13	0.07	shared split to present	protein paths Table 2	10.1073/pnas.192449699	AA paths	different proteins and ancestral background
+Lee et al.	2013	Arthropods	molecular	later Phanerozoic	5.5		Cambrian	phylogenetic clocks Ediacaran origin	10.1016/j.cub.2013.07.055	molecular radiation	clock assumption and taxon specific
+Wielgoss et al.	2013	E. coli mutT	point mutation	ancestral strain	150.0		experimental generations	synonymous changes	10.1073/pnas.1219574110	experimental mutation	mutation supply only
+Weaver et al.	2022	Mammals	amino acid between compartments	nuclear mitochondrial proteins	11.5		root to tip	maximum over mammalian paths within lineage lower endpoint 3.5	10.1093/molbev/msac233	cross-compartment AA	upper endpoint of 3.5–11.5 within-lineage contrast

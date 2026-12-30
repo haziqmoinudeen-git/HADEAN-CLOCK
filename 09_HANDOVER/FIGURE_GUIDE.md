@@ -1,0 +1,9 @@
+# Figure guide
+
+The article embeds the two compositions after its references. Source exports under 05_FIGURES/source_data carry the figure number and panel letter. Figure 1A is an arbitrary drawing in diagram coordinates. E and the pooled mean are the measured quantities. In panel B read the LG dots from S5 with conditional percentiles in S9 and S22. In panel C read upwards from LG on the shared tree, then compare the prediction improvement in Figure S1C. Only LG has matched uncertainty in this panel. See S3–S11 and S21.
+
+Figure 2A maps the immediate-duplication model. The star uses 4360/4200 and the grid covers only regularly spaced starting dates. Figure 2B uses the separate 4330 Ma stress test, with scenario dates as y labels. The purple category has heterogeneous units. Only the first two points directly compare protein distances from a common split across lineages. Figure 2C transforms one fixed ratio for the seven stated assumptions. Subtract the y ordinate from the permissible window to read remaining slack. S13–S15 and S29 give the exact calculations.
+
+Figure S1A isolates sampling variation. S1B compares original and filtered positions. S1C reports predictive gains with shared folds. S1D highlights sharp curvature as delay approaches the horizon. Figure S2 exposes the actual five reference trees with copy labels in Newick and midpoint orientation for plotting. Figure S3A shows family ordering after filtering or reoptimising. S3B identifies which delays remain compatible across the age grid. See supplementary legends and claim mapping for input links.
+
+Use the PDFs for typesetting at about 180 mm, SVG for editing, PNG for previews and TIFF for raster submission. Panel PDFs are under panels. Every output comes from figures.py using the stored JSON, reference arrays and trees. The script uses the noninteractive Agg backend when invoked through Make.

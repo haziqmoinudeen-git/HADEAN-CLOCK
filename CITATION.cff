@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Cite the standalone software revision, primary alignments and final author-approved article."
+title: "HADEAN CLOCK — ancestral protein divergence and conditional time requirements"
+authors:
+  - name: "HADEAN CLOCK project"
+type: software
+version: 0.1.0-rc1
+license: MIT

@@ -1,0 +1,11 @@
+software	version
+Python	3.12.7
+IQ-TREE	1.6.12
+biopython	1.88
+python-docx	1.2.0
+scipy	1.14.1
+numpy	2.0.2
+matplotlib	3.9.3
+openpyxl	3.1.5
+Pillow	12.3.0
+pandas	2.2.3

@@ -1,0 +1,8 @@
+name: hadean-protein
+channels: [conda-forge, bioconda]
+dependencies:
+  - python=3.12
+  - pip
+  - iqtree=1.6.12
+  - pip:
+      - -r requirements.txt

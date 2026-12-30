@@ -1,0 +1,7 @@
+# Validation scope
+
+Source replay used the retained alignment and branch collection followed by a second, freshly fetched copy of the ten upstream files. Both passed the source digests and all path checks. Comparative likelihood scoring was independently recalculated by recursive pruning for 24 training trees. Maximum discrepancy from the program's training score was 0.007994 nats. The bootstrap panel comprises 600 paired fits. Historical EF prediction tests use the recovered totals, sites and independent training scores in the retained data. The supplied validation checks arithmetic and consistency rather than biological truth. Hashed files are ordered reproducibly. Binary rendering metadata may change on rebuild.
+
+Numerical tests derive the five LG roots, compute model and sensitivity contrasts, validate reference windows and check paired bounds. Numerator and denominator were recalculated for every LG seed using the same draw. Site intervals apply to the designated fixed trees. The 0.2 nat training check was tightened to 0.02 in the new predictive scoring after inspecting the residuals. All full data were rescored with unchanged parameters. Hardware-dependent likelihood optimisations can converge to distinct local optima.
+
+Test logs record the last local run. Input and final SHA-256 files control copying. The CI definition replays the retained paths. Full refits run only by explicit command.
