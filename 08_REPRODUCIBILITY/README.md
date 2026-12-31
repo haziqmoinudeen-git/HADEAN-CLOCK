@@ -17,3 +17,5 @@ Each shell command is issued from the standalone repository root. The Makefile d
 |Smoke and archive tests|make validate verify|All numerical tables and hashes|
 
 The checksummed-input workflow runs independently of upstream servers. Source re-estimation and manuscript validation should be performed in separate clean clones if comparing instrument versions. Keep the original manifest for comparison. White space in the historical TSV files is significant.
+
+The comparative panel uses exact_prediction.py for training and test replay, conditional.py for paired drawing, comparison_tables.py for scores, atlas.py for transformations and publish_figures.py for both compositions. S34 holds fitting times and executable versions. Follow the current METHODS_HANDOVER for staged-input instructions.

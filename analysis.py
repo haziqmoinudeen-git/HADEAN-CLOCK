@@ -43,7 +43,7 @@ def measure(t,keep=None,expected=None):
     assert keep<=set(a)|set(b)
     return (edge,*(np.mean([d for n,d in x.items() if n in keep]) for x in [a,b]),
             np.mean([d for n,d in (a|b).items() if n in keep]))
-def build():
+def archived():
     paths=pd.read_table(data/'checked_paths.tsv.gz')
     rows=[]
     def add(family,model,n,edge,a,b,pooled,source):
@@ -121,7 +121,17 @@ def build():
         save(frame,tables/f'S{index:02}.tsv')
     save(g,'04_RESULTS/ACCELERATION.tsv')
     save(i,'04_RESULTS/INVERSE.tsv')
-    print(scores,lo,hi)
-    print(g.query("model=='C60' and originMa==4330 and delayMyr==0 and lucaMa%100==0").fold.round(2).tolist())
+
+    # Historical chronology is replaced by the complete grid.
+    # print(g.query("model=='C60' and originMa==4330 and delayMyr==0 and lucaMa%100==0").fold.round(2).tolist())
+
+def build():
+    archived()
+    from comparison_tables import collect_panel
+    from atlas import project
+    from panel_outputs import extend
+    collect_panel()
+    project()
+    extend()
 if __name__=='__main__':
     build()

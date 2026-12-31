@@ -20,9 +20,9 @@
 
 10. Lee, Michael S.Y., Soubrier, Julien, Edgecombe, Gregory D. (2013). Rates of Phenotypic and Genomic Evolution during the Cambrian Explosion. Current Biology. https://doi.org/10.1016/j.cub.2013.07.055
 
-11. Weaver RJ, Rabinowitz S, Thueson K et al. (2022). Genomic Signatures of Mitonuclear Coevolution in Mammals. Mol Biol Evol. https://doi.org/10.1093/molbev/msac233
+11. Degnan PH, Lazarus AB, Wernegreen JJ (2005). Genome sequence of Blochmannia pennsylvanicus indicates parallel evolutionary trends among bacterial mutualists of insects. Genome Research 15, 1023–1033. https://doi.org/10.1101/gr.3771305
 
-12. Wielgoss, Sébastien, Barrick, Jeffrey E., Tenaillon, Olivier et al. (2012). Mutation rate dynamics in a bacterial population reflect tension between adaptation and genetic load. Proceedings of the National Academy of Sciences. https://doi.org/10.1073/pnas.1219574110
+12. Williams AM, Friso G, van Wijk KJ, Sloan DB (2019). Extreme variation in rates of evolution in the plastid Clp protease complex. The Plant Journal. https://doi.org/10.1111/tpj.14208
 
 13. Mahendrarajah TA, Moody ERR, Schrempf D et al. (2023). ATP synthase evolution on a cross-braced dated tree of life. Nat Commun. https://doi.org/10.1038/s41467-023-42924-w
 
@@ -32,4 +32,11 @@
 
 16. Moody ERR, Mahendrarajah TA, Dombrowski N et al. (2022). An estimate of the deepest branches of the tree of life from ancient vertically evolving genes. Elife. https://doi.org/10.7554/elife.66695
 
-Sources 1–5 address paralogy and interpretation, 6 documents sequence provenance and a LUCA scenario, 7 the software, 8 the RNA hypothesis and 9–12 the benchmark. Reference 13 supplies the comparative ATP framework. References 14–15 motivate deferred candidates, and 16 addresses marker-specific rates. The 4.33 Ga date is a parameter choice. See S15 for measurement definitions.
+
+## Extension for realised substitutions
+
+We searched for amino acid branch-rate contrasts in reduced symbionts and unusually rapid chloroplast proteins. See S15 for units and S41 for excluded comparisons. [Degnan and colleagues](https://doi.org/10.1101/gr.3771305) report an IspE contrast of 14× versus 1.88× across proteins. [Williams and colleagues](https://doi.org/10.1111/tpj.14208) give an extreme ClpP1 comparison exceeding 3000× in a short plant interval. The PsaA values imply 13.18×. These examples establish the importance of identifying which gene, denominator and duration enter each contrast. Use only S15 in primary comparisons.
+
+The article bibliography governs numbering. Former benchmark references 11 and 12 are preserved in S41. Additional paralogy sources retain their original handover numbers.
+
+The rate register distinguishes the age of the comparison, the molecular quantity and the reported uncertainty. S15 contains the eight observations. S41 preserves the two audit-only records.

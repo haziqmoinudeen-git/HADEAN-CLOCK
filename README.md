@@ -1,8 +1,8 @@
-# Ancient protein duplications challenge short Hadean timelines for protein evolution
+# Ancient protein duplications challenge a Hadean origin of life
 
 **HADEAN CLOCK · standalone communication · author review**
 
-Five ancient duplications record very different amounts of change before universal cellular ancestry. The connecting edge of EF-Tu and EF-G corresponds to about 71% of subsequent evolution under LG. With the best-predicting EF mixture this rises to approximately 115%. The other pairs span 8–18% under LG.
+Three-fold prediction selected C60 for EF-Tu/EF-G, SRP/receptor, ATP synthase and LeuRS/ValRS and C40 for TyrRS/TrpRS. The estimated mean path before LUCA reaches 115.5% of subsequent divergence for the elongation factors and 8.2–19.9% elsewhere. The EF conditional site range spans 71.6–201.7%. [Comparative handover](09_HANDOVER/COMPARATIVE_COMPLETION_HANDOVER.md) · [All 25 fits](06_SUPPLEMENTARY/tables/S33.tsv)
 
 ![Protein evidence](05_FIGURES/main/Figure1.png)
 

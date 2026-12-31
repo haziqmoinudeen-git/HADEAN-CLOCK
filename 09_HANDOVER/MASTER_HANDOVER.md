@@ -1,3 +1,11 @@
+# Ancient protein duplications challenge a Hadean origin of life
+
+Start with [the comparative update](COMPARATIVE_COMPLETION_HANDOVER.md) and [author results](RESULTS_HANDOVER.md). The five pairs now have identical candidate sets and site allocation rules. C60 leads except in TyrRS/TrpRS, where C40 narrowly leads. EF remains first under each model. In the illustrative 130 Myr window EF requires 37.3× [23.1–65.2] versus 2.7–6.4× for the other systems.
+
+Use S33 for prediction, S35–37 for paired uncertainty, S43 for selected versus common profiles and S45–46 for scenarios. KEY_NUMBERS.json contains all-model alternatives. See FIGURE_GUIDE.md for panel paths and VALIDATION_REPORT.md for the release checks. The manuscript and two figures are ready for author editing. The author must finalise declarations, confirm earlier dissemination and decide whether to commission unrestricted resampling before submission.
+
+## Standalone background
+
 # HADEAN CLOCK | master handover
 
 The question is how much protein evolution preceded universal cellular ancestry. Start with RESULTS_HANDOVER, then inspect the first figure and the worked edge example in the Supplement. The communication uses ancestral divergence, held-out prediction and rate requirements. The earlier project contributed measured molecular paths and tests. The new contribution includes a reconstructed multi-family comparison with site resampling, paired prediction under a mixture, explicit preparation delays and inverse scenarios.

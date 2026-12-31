@@ -1,5 +1,6 @@
 file	bytes	stage	operation	sha256
 01_DATA/ATP_independent.tsv	496	earlier numerical record	analysis.py	83a311acf2c20fdf328f23cd50edcf9123e143fba2d35f4d24b00ddddf79bb29
+01_DATA/EF_C60_pilot.tsv	21991	comparative panel	compare.py + conditional.py + pilot.py + panel_outputs.py	f6418d22a26eb069056d5ef934aa3ba3f0253b1d38ff4f071f34f58e5c4b4579
 01_DATA/EF_additional.tsv	54546	earlier numerical record	analysis.py	685fc80b64fa0d8c9e5105f22317235105c68af0672f31bfe44a0041452b5d8d
 01_DATA/EF_bootstrap_expanded.tsv	18987	earlier numerical record	analysis.py	11b95145084a5fa643c02c67a749e1ce18bf7d96236454b0e3752a9352d9b815
 01_DATA/EF_decoy_sensitivity.tsv	158	earlier numerical record	analysis.py	06af4c6e8f5b02f054d3d1270dde87118e7a835cb944adb3b02c0d6ec2177d68
@@ -13,19 +14,26 @@ file	bytes	stage	operation	sha256
 01_DATA/EF_structure_map.tsv	33822	earlier numerical record	analysis.py	46d1fb69aa31e590c56c207ae5e30eaedd2dc097d358ea93783cc0fcd51c6375
 01_DATA/EF_substitution_model_sensitivity.tsv	1481	earlier numerical record	analysis.py	555961942a1823ceced0a3b5334b35ad14bcc7390675c0e20e52d81f3d58d15a
 01_DATA/EF_topology_splits.tsv	1429	earlier numerical record	analysis.py	cbe304e06a6105f97664a33f22177090d699b5826397b0063a527dc2b1572d40
-01_DATA/README.md	1232	earlier numerical record	analysis.py	4c32dff36be827dc4f28c1e728344518fb2470ca2829e88db6054b7ebe28e795
+01_DATA/README.md	1616	earlier numerical record	analysis.py	818ce524df52d59ae5ee9e2433104196ed4fb978f97b33fc74fd6175bafa7189
 01_DATA/SOURCE.md	400	earlier numerical record	analysis.py	fd09d60ffc187e4284e31ab0ae4b92d83239fd78cad8d13c0c9bcd8060166aa7
 01_DATA/accessions.tsv	5744	earlier numerical record	analysis.py	40d86eb66c746d72299aebfceb00ee7a82036744924159ac1ec47148f9c1b33d
+01_DATA/benchmark_archive.tsv	1115	earlier numerical record	analysis.py	cc013c073b34a6fdb52a9a7557b68cb771c3e5833f13d491d1b1825aa9a5fc4c
 01_DATA/candidates.tsv	683	new compilation	analysis.py + publication review	e2eb2d9dd9e3863a042e088e969337d5c4a68fddafcb0f508e66304bdfb63757
 01_DATA/checked_paths.tsv.gz	19032	earlier numerical record	analysis.py	2d0c3d9dd641d6ea5e931c58ca1f3acbb8b4b872d537e392c717c632cbaf511c
+01_DATA/conditional_audit.tsv	4252	comparative panel	compare.py + conditional.py + pilot.py + panel_outputs.py	7d00a1531f06cfa4d0df78bce13faed5abd6850d5e77ad38828f75bbcfdd6c5c
 01_DATA/data_sources.tsv	3757	new compilation	analysis.py + publication review	911275cf232df6817f4aa8ee6f18323a9ccbb4cf4ef4d714c450b490d5b3fcf3
+01_DATA/draw_checks.tsv	1537	comparative panel	compare.py + conditional.py + pilot.py + panel_outputs.py	af744e339de9553f721590dee60c259dd6743b8de509bd13b81731dadd6947b6
+01_DATA/excluded_rate_records.tsv	875	earlier numerical record	analysis.py	a4ff5178f6e74b62138f74835ff82269e7e02de9dae932c921fd76f902f78ee7
 01_DATA/family_cv.tsv	1573	fresh likelihood computation	folds.py + predict.py	cf999ea919d9b37ab8042d4ca82d9b39d7c7eb30ba1f03aaa573f867c46341cd
 01_DATA/pre_luca_branch_lengths.tsv	686	earlier numerical record	analysis.py	4daff22a5a5ffae179edb30852084ce7f1929429d72a23517d2c72f32e26d8ae
-01_DATA/rates.tsv	1115	new compilation	analysis.py + publication review	cc013c073b34a6fdb52a9a7557b68cb771c3e5833f13d491d1b1825aa9a5fc4c
+01_DATA/profile_draws.tsv.gz	6507759	comparative panel	compare.py + conditional.py + pilot.py + panel_outputs.py	8eff6db5e6699fd434a1391ba74adc68ddfd6893f1deefb304f9f2a88fc139de
+01_DATA/profile_panel.tsv	349803	comparative panel	compare.py + conditional.py + pilot.py + panel_outputs.py	bf6688dff7bcdf25f5c46c9588b3e947a8aff91efc16dd96c2181771696d8449
+01_DATA/rates.tsv	3836	new compilation	analysis.py + publication review	98f86bdefeb5314d0490aa4bd0d64419956f81c9914239fa3a653b4bded5048c
 01_DATA/refit_boot.tsv	38861	fresh likelihood computation	resample.py	6b341cf61659076e717dc1d9927c4b38f1856d65e4d17e5598f59b5a24cd2ce5
 01_DATA/refits.tsv	3236	fresh likelihood computation	refit.py + sensitivity.py + collect.py	3a2b4081a8ffee6a61a741b19e665756c470bf81a8666df12f1ec2f0ca7139ab
-01_DATA/scenarios.tsv	553	new compilation	analysis.py + publication review	ef5863e7cf7f1b80c8f88fc961ecba3ff292d47ec9f942e8c8cb4ddfeb7811b9
+01_DATA/scenarios.tsv	664	new compilation	analysis.py + publication review	d169949797a73c2b088ea9d24fa3658cf92a3974d427c3b216db34c4172b58df
 01_DATA/sequence_manifest.tsv	57121	new compilation	analysis.py + publication review	ac9aaafefc6a7a989b31033a1d46d5b37c827be216b6f6bc33804c813731f09a
+01_DATA/substitution_specs.tsv	1794	comparative panel	compare.py + conditional.py + pilot.py + panel_outputs.py	56fced0d904aa7bbb9979692232d7976bab61d65388e03ee11d5cb1353c3dbe9
 01_DATA/validated_relative_evolutionary_depth.tsv	8289	earlier numerical record	analysis.py	1757f5121f05800bf7dc8f5a68b8c4e7380a949f72cbfef986fa9fd622e25c68
 03_PHYLOGENETICS/1_LG+C20.nwk	11338	new fit	collect.py	4d06ddd1aae09bfe7ce0b114965bd632a4a41cc7836b8bc5f9b9cb66e6ad874a
 03_PHYLOGENETICS/1_LG.nwk	11338	new fit	collect.py	7e0c4c7df6a15f48aabd0cdc92fe52fb5278ca3cf4b9f24aa323fab24043c205
@@ -50,7 +58,7 @@ file	bytes	stage	operation	sha256
 03_PHYLOGENETICS/5_occupied.nwk	8608	new fit	collect.py	0b29e80c6f9d53033e84d99625e3ce0147be969e51974f543495831bc0ba8a68
 03_PHYLOGENETICS/5_pairs.nwk	6686	new fit	collect.py	0ff1a944218a8bcb59ce249771088d4f0148cc0bd46eb4ecf9e41691982e3ec2
 03_PHYLOGENETICS/B_GTPase.nwk	10584	retained EF tree	analysis.py	2aa55bb8862b5500adfc261b5d61fd4e168388e1f3791eb88bb9e8da52752781
-03_PHYLOGENETICS/C10.nwk	10584	retained EF tree	analysis.py	270e99cbb9ba1292fe64ec0b8f27c1cd64fe4b48f5250d8b18f953e0623e544e
+03_PHYLOGENETICS/C10.nwk	10584	new fit	collect.py	270e99cbb9ba1292fe64ec0b8f27c1cd64fe4b48f5250d8b18f953e0623e544e
 03_PHYLOGENETICS/C20.nwk	10584	retained EF tree	analysis.py	3b87a5a1979773e562967bbf0297d88682466914b4ab3f0452c70042a8dbe0ee
 03_PHYLOGENETICS/C40.nwk	10584	retained EF tree	analysis.py	f83c21234d3aa3252204b77859f3064a681e45c7994c1b66b3c774d377435f34
 03_PHYLOGENETICS/C60.nwk	10584	retained EF tree	analysis.py	ed04a71fd6d4da7c0f83c25f601e1feb295299f7a5d14f6473a924e4dcccfe7f
@@ -65,7 +73,7 @@ file	bytes	stage	operation	sha256
 03_PHYLOGENETICS/I_II_shared.nwk	10584	retained EF tree	analysis.py	5b09c76bc2882387dd085cd0ef934308719111887e9dce3508cc3503b1377aae
 03_PHYLOGENETICS/I_core.nwk	10584	retained EF tree	analysis.py	6d9e9961055ebd58befd85f072c5e0e19698c5e6e5cee9880775d8910d7893ef
 03_PHYLOGENETICS/LG.nwk	10584	retained EF tree	analysis.py	4d32f17e413f383de6eb8a28a30fe3b93063e4293fd2e4194d1206417374da6f
-03_PHYLOGENETICS/README.md	830	retained EF tree	analysis.py	8345a34e3a0200444413b421b5c6e619d249a39f13ffff794c3a42ceac93753f
+03_PHYLOGENETICS/README.md	1087	retained EF tree	analysis.py	7f62726ea25aad8aa02b3e02d9a9fffaeb5dbb6d98313f6fd89474b588d3e901
 03_PHYLOGENETICS/core_complement.nwk	10584	retained EF tree	analysis.py	00caebc4d24a69c42ca63b458b3829593506ee4f8ed8a8f725f75f3888ac73f8
 03_PHYLOGENETICS/drop_bin1.nwk	10584	retained EF tree	analysis.py	c7b62b41038969546996db02a743ec3c34d78b716568502e54e66f3760d25034
 03_PHYLOGENETICS/drop_bin2.nwk	10584	retained EF tree	analysis.py	c5d3638d90128552425d5432b5b1fcf4bdebea22f141a8b25343562ae7327f42
@@ -74,59 +82,167 @@ file	bytes	stage	operation	sha256
 03_PHYLOGENETICS/drop_bin5.nwk	10584	retained EF tree	analysis.py	c249f1be9c452eee31e2542c4126d320349c06221dff9204577bbfd7fb31b7f6
 03_PHYLOGENETICS/drop_bin6.nwk	10584	retained EF tree	analysis.py	64944ed0c70b6c29677ca47dfa0bd8a04e89c3a909bb386c76e659897d209041
 03_PHYLOGENETICS/fixed	5501	retained EF tree	analysis.py	5732a65ad2fa276672cefdeb78f8af7180df264a7e1ea0f4a5001e3c0e77eedf
+03_PHYLOGENETICS/folds/1_0_0.nwk	11338	new fit	comparison_tables.py	371542fadc804ac6c81af50eaa4cef2c0985bf10a0c01868d021fd5f72b02cd5
+03_PHYLOGENETICS/folds/1_0_1.nwk	11338	new fit	comparison_tables.py	cff21c4e5f9b4f4f6b2ea2a0468c91e2bd764f2172c5b685f1e385f6ed2aaba2
+03_PHYLOGENETICS/folds/1_0_2.nwk	11338	new fit	comparison_tables.py	790959c828a4989bde83215e1d72843f63901948aa9dbd26d067c9329d3fb86d
+03_PHYLOGENETICS/folds/1_10_0.nwk	11338	new fit	comparison_tables.py	77a74f8e78015fc58b4d0dc33e08c9e2181f81bd903c0dbebcd715b3eb3929b0
+03_PHYLOGENETICS/folds/1_10_1.nwk	11338	new fit	comparison_tables.py	661305d8bba83ac3a31a03c895e3f4bcf07fd276ffd399e4c6cef0a010f613fd
+03_PHYLOGENETICS/folds/1_10_2.nwk	11338	new fit	comparison_tables.py	e464f3f4b47efea4f29fa993c8a02b110ec7e3c88c77defe4548ee7fd2e9211e
+03_PHYLOGENETICS/folds/1_20_0.nwk	11338	new fit	comparison_tables.py	ff4a383c3a51bbb47d1f4e594c86f32e33ff8679f9575ef1ee77b8408fcad5b4
+03_PHYLOGENETICS/folds/1_20_1.nwk	11338	new fit	comparison_tables.py	eee568651ac49b9a13d6053ab5ecdd57a4c61d100841b7e78cd5c76725aa2b23
+03_PHYLOGENETICS/folds/1_20_2.nwk	11338	new fit	comparison_tables.py	e1a0de8204b4191a05077d999f7be2eb6cbad165b7f8555b4dfc139630b7827a
+03_PHYLOGENETICS/folds/1_40_0.nwk	11338	new fit	comparison_tables.py	640c9dc544bec2670e2f601f0c6e016dd7e5a2283edf6a9ec662bb2b15c7219c
+03_PHYLOGENETICS/folds/1_40_1.nwk	11338	new fit	comparison_tables.py	67bc094eb6107af47ea195aeadbd90103d6bb9cb6007a99370b1cca16f2eade3
+03_PHYLOGENETICS/folds/1_40_2.nwk	11338	new fit	comparison_tables.py	f5bdcc9df2fa07b12240ceb8ed72f01615327026e8174d5886a26f41e35e94ab
+03_PHYLOGENETICS/folds/1_60_0.nwk	11338	new fit	comparison_tables.py	547e4858117f414f16e9b47a90eb1a0820864735b47247f5d6673e8a37f016e7
+03_PHYLOGENETICS/folds/1_60_1.nwk	11338	new fit	comparison_tables.py	2ac51fe61826634f931ba31118ff64aa99e732029f4fdb6d47180bc7d5c36726
+03_PHYLOGENETICS/folds/1_60_2.nwk	11338	new fit	comparison_tables.py	4b34d305bbab00a56fc8f6585729ff05b5fa41af667ab3aeba80932cbd8cdaaf
+03_PHYLOGENETICS/folds/2_0_0.nwk	10584	new fit	comparison_tables.py	c8cf05dd9c8aa91e6d609ec07619ef5f551475005d5858f1281997c0566cbd3b
+03_PHYLOGENETICS/folds/2_0_1.nwk	10584	new fit	comparison_tables.py	f89f39a53896154bcf004563516e9983956f38951a8ecb008d0cc2f31550a97d
+03_PHYLOGENETICS/folds/2_0_2.nwk	10584	new fit	comparison_tables.py	bdaf44c3de95a4f55fe5a9db8438f688911b2b0c263cbb1c2e2723ac135e9f73
+03_PHYLOGENETICS/folds/2_10_0.nwk	10584	new fit	comparison_tables.py	7fb3b8e4c9a0642de6bf9a438262c5bd9cfc6d2a6f7b528cddd21617480a19b0
+03_PHYLOGENETICS/folds/2_10_1.nwk	10584	new fit	comparison_tables.py	886468a14847ba3a5a981dbba8cb966c4a117adaf190a6de59c89a274301dddf
+03_PHYLOGENETICS/folds/2_10_2.nwk	10584	new fit	comparison_tables.py	b7b1dc5042357381d1002ec6c60771aecdba10920aca3e64a47f18f0547ce067
+03_PHYLOGENETICS/folds/2_20_0.nwk	10584	new fit	comparison_tables.py	a0bfc5da481d24ab353ab6ea934c0b7ee034c1674ca4487a3980eefb2b69cd58
+03_PHYLOGENETICS/folds/2_20_1.nwk	10584	new fit	comparison_tables.py	9e941e0c3f5735337cb0bca517aeba2202ebe30ea810d571d1b55786fdf997ac
+03_PHYLOGENETICS/folds/2_20_2.nwk	10584	new fit	comparison_tables.py	285aaa14611af5f76db5a433d125e65934eb1ed8faa9e93f159c28e66ae546ef
+03_PHYLOGENETICS/folds/2_40_0.nwk	10584	new fit	comparison_tables.py	2e56137a01b21e6a6671ad83942384dcd3163d1f1637767378ed9b34a552b952
+03_PHYLOGENETICS/folds/2_40_1.nwk	10584	new fit	comparison_tables.py	3de78d88c61ea1ea1514fc82734c29f1133aa561079896cd02e4abc9c2b288f4
+03_PHYLOGENETICS/folds/2_40_2.nwk	10584	new fit	comparison_tables.py	671e1a44e362f9c33556413fec70598b4b2e080aac0da6b2395434885b2d194a
+03_PHYLOGENETICS/folds/2_60_0.nwk	10584	new fit	comparison_tables.py	6bbdd049653760fbf50e27a31bb15ada763faf4da2cb04a33a4ef3d5e15a54f0
+03_PHYLOGENETICS/folds/2_60_1.nwk	10584	new fit	comparison_tables.py	b531972cc82e2f93e5b137abbc7ec70a13dea12c8f2e360d3c89936605f35e6d
+03_PHYLOGENETICS/folds/2_60_2.nwk	10584	new fit	comparison_tables.py	949ee72fd364677164426cc211cb55161b748919add9bb7dc03e61a272683e0c
+03_PHYLOGENETICS/folds/3_0_0.nwk	7478	new fit	comparison_tables.py	f150d643ecf392ec24a60046cf39a58f016cbddb3735502b1ab34f6225964d00
+03_PHYLOGENETICS/folds/3_0_1.nwk	7478	new fit	comparison_tables.py	174f1348949978e3b0bcf14c87a4a3232e4e722f2cb7396cdb4a4c0b384b2375
+03_PHYLOGENETICS/folds/3_0_2.nwk	7478	new fit	comparison_tables.py	c664c9fb84677e631ff16412929160b19a8e9508139a07924e94a9588d7dfbb9
+03_PHYLOGENETICS/folds/3_10_0.nwk	7478	new fit	comparison_tables.py	5d3f9167969239bd4577007194dd297665deb1b80f1dce5aa93e733820262791
+03_PHYLOGENETICS/folds/3_10_1.nwk	7478	new fit	comparison_tables.py	1a7f7565310d27dbb1cf32988240fe378ef00605b188124cafe8e750e1b29155
+03_PHYLOGENETICS/folds/3_10_2.nwk	7478	new fit	comparison_tables.py	6585a1c1efc2c89cd614601dc16cfa7721cce1181bb5c7cbb91f8480f9247d41
+03_PHYLOGENETICS/folds/3_20_0.nwk	7478	new fit	comparison_tables.py	ee12e1c2d10c12f82a14d0b19cebb7355b52e7021625ae056ac54ce5fa20061e
+03_PHYLOGENETICS/folds/3_20_1.nwk	7478	new fit	comparison_tables.py	e97b2c1c2bdbd2b7d33c3e512073647035eec90dd9b78b4e8a0375bffd65fe47
+03_PHYLOGENETICS/folds/3_20_2.nwk	7478	new fit	comparison_tables.py	5ec8d91277bc54d779863395b15c9f8585350ec308b51131a87e59959541436f
+03_PHYLOGENETICS/folds/3_40_0.nwk	7478	new fit	comparison_tables.py	334df22a96cddbdda0d3d9664d68c94f02d952a673d5248feb67c14f90aab0d9
+03_PHYLOGENETICS/folds/3_40_1.nwk	7478	new fit	comparison_tables.py	b81db87f6d556c563311bcd4723f600b9cb2c4e5952472795c9a70bfcf8c873f
+03_PHYLOGENETICS/folds/3_40_2.nwk	7478	new fit	comparison_tables.py	364d3fc79000a1bc89bae5df158d2eb5c160941388d4ada8a7a98d693bc35357
+03_PHYLOGENETICS/folds/3_60_0.nwk	7478	new fit	comparison_tables.py	f9dc9be6944850abe6ee3268dde7990239a102359fba7d269920eb819297b666
+03_PHYLOGENETICS/folds/3_60_1.nwk	7478	new fit	comparison_tables.py	81b229bd4a23060c761f465c7321a11990d65432cde7367b24d9dfa1fc15fb15
+03_PHYLOGENETICS/folds/3_60_2.nwk	7478	new fit	comparison_tables.py	bdb3ce72308bb7eb72c57382aa003a5cfc602c5d7f0ce3ee077483a3a8e131e2
+03_PHYLOGENETICS/folds/4_0_0.nwk	6893	new fit	comparison_tables.py	a7f455900131e9989fdcb472cad0292e33875dbacb0724302a49648f0858437a
+03_PHYLOGENETICS/folds/4_0_1.nwk	6893	new fit	comparison_tables.py	0a1edc5dadea9065569713c9ad3d4661badd874b9789a426e1a1706d96ae591e
+03_PHYLOGENETICS/folds/4_0_2.nwk	6893	new fit	comparison_tables.py	60f2e268634774cfdd39da82fd6062a78d878a9e70206cd01dc1e61ad9a4f1dd
+03_PHYLOGENETICS/folds/4_10_0.nwk	6893	new fit	comparison_tables.py	1bd62becb62ef0c95682a9eafe73d967fd89d7743dabd58da600467743b10392
+03_PHYLOGENETICS/folds/4_10_1.nwk	6893	new fit	comparison_tables.py	b7e373067d100321210f6695cf2f42494a67a57fa5fb3b959d1fddbe556c74e9
+03_PHYLOGENETICS/folds/4_10_2.nwk	6893	new fit	comparison_tables.py	05df3a309e9a7bdaca4e1315c9c2be32726f5fe4c9ab553af1867da3cf7ab5d5
+03_PHYLOGENETICS/folds/4_20_0.nwk	6893	new fit	comparison_tables.py	109b2120f86dd95f48bcbb4a59a3d625da3504b271712f9ab0a5d4c5e3eebb17
+03_PHYLOGENETICS/folds/4_20_1.nwk	6893	new fit	comparison_tables.py	80da689a1cd27fec89d158ef644891237cb311d13c4e6b1a548a7265caaf7608
+03_PHYLOGENETICS/folds/4_20_2.nwk	6893	new fit	comparison_tables.py	12bc224e002276c37fcc94529112f234e5f8391ebdacb4928dc9304a5de6ec63
+03_PHYLOGENETICS/folds/4_40_0.nwk	6893	new fit	comparison_tables.py	b471d3100261093e3390b03854257ff4044667f7d2946573052830e5f6e2f9ed
+03_PHYLOGENETICS/folds/4_40_1.nwk	6893	new fit	comparison_tables.py	7f556db722ec720b4dfa6e6386f5cdaf70a3a3611223eb5aebc3eebdd954ae70
+03_PHYLOGENETICS/folds/4_40_2.nwk	6893	new fit	comparison_tables.py	296b31fd49a96b89e26071f15ea2e311215373ec846ec9a963f63c57825a6a34
+03_PHYLOGENETICS/folds/4_60_0.nwk	6893	new fit	comparison_tables.py	34a0240e3d57ca70ab0223b4072c5969b6cb8271deadc8a4fa8f8144cb94724c
+03_PHYLOGENETICS/folds/4_60_1.nwk	6893	new fit	comparison_tables.py	1e20c78fa073f7a63b2ddb9481a85fbfba5fcff1555880fe854c3418d38877c0
+03_PHYLOGENETICS/folds/4_60_2.nwk	6893	new fit	comparison_tables.py	541be1802fdc4832f2431509cde6b7f26e1664570929a3688b9a77c366dd89ae
+03_PHYLOGENETICS/folds/5_0_0.nwk	8608	new fit	comparison_tables.py	6be1b9747cd111b41d5647ef8c55e65be3dce328baccf990d428173f4f4ff01d
+03_PHYLOGENETICS/folds/5_0_1.nwk	8608	new fit	comparison_tables.py	6d2300206111953af5bef349f781f3a12f4286ac4086ce6162fb8cf4e2428a1a
+03_PHYLOGENETICS/folds/5_0_2.nwk	8608	new fit	comparison_tables.py	a03864edbfb301231270e664bb5ed36651f5b7809cba39a3f5182489dae07b1b
+03_PHYLOGENETICS/folds/5_10_0.nwk	8608	new fit	comparison_tables.py	f4cd13bf91fa463f4eec7972ac5008b04924cce6e9666dfa9a67e7d89ccd2c38
+03_PHYLOGENETICS/folds/5_10_1.nwk	8608	new fit	comparison_tables.py	0178812dc12310eb95fe4531f0f4e80ac26384632b5f1f88fe2043b250540a75
+03_PHYLOGENETICS/folds/5_10_2.nwk	8608	new fit	comparison_tables.py	cc53510b93a10696a5b8da4434b5d59b50cdd7d3392f09a5b8375ed68521b2e0
+03_PHYLOGENETICS/folds/5_20_0.nwk	8608	new fit	comparison_tables.py	f3005aba7a0f6a33cfb00fe70c809eaa4a5145e07e0628aaaf54e901f72a793a
+03_PHYLOGENETICS/folds/5_20_1.nwk	8608	new fit	comparison_tables.py	c6db1a2dac402b9edd664097a4eb57238a3950d68b17356dd4a35080e76d433e
+03_PHYLOGENETICS/folds/5_20_2.nwk	8608	new fit	comparison_tables.py	ed9bac57438e40ffc88ec28596e0e2dd1c4685ea41a97395e9d392fd4ffd7865
+03_PHYLOGENETICS/folds/5_40_0.nwk	8608	new fit	comparison_tables.py	9db3b242f78d2dbf48ca7e82cbe7c8db532114b04ecef70f7150e46f2bd00c90
+03_PHYLOGENETICS/folds/5_40_1.nwk	8608	new fit	comparison_tables.py	0b756afc96d83dd75b9b0b8680faa362ec60a39e6186b2d1f4fa0ddd23e496df
+03_PHYLOGENETICS/folds/5_40_2.nwk	8608	new fit	comparison_tables.py	b6740a77b7a47cfd7bb56c6b260dda9ef396ffea525878133d8a9ba39c52b621
+03_PHYLOGENETICS/folds/5_60_0.nwk	8608	new fit	comparison_tables.py	4cb953f05df90da93a8d126ac928854f1f1437863893c611c51d35ca64d7d36c
+03_PHYLOGENETICS/folds/5_60_1.nwk	8608	new fit	comparison_tables.py	3bc5929f8f3131416162d9392a83ce5ece0e542419c091879e989f0820000782
+03_PHYLOGENETICS/folds/5_60_2.nwk	8608	new fit	comparison_tables.py	eecbf90f7d55474b2f2536a8b6db76c1964c045476ea244ece409f94f4ae8705
 03_PHYLOGENETICS/free.nwk	11311	retained EF tree	analysis.py	668e3c5cc056c6321852ee38a4a9b92259bcb9f2d17dcb7321f18a80017082f1
 03_PHYLOGENETICS/freeC20.nwk	11311	retained EF tree	analysis.py	5beed1bef69d29cf66b6cf62903f3ad729a2e101db6d6156125d07271f35f0ad
 03_PHYLOGENETICS/high_occupancy.nwk	10584	retained EF tree	analysis.py	acab9ea28e0a93eedacd524854bbaba0aec254d3f68ae717bfc244a4654b99b2
+03_PHYLOGENETICS/profiles/1_10_-1.nwk	11338	new fit	comparison_tables.py	6777b650de86b62fb5b67df77f2a4a22667e3013b08e7d346d217ecc9d9dcb1a
+03_PHYLOGENETICS/profiles/1_40_-1.nwk	11338	new fit	comparison_tables.py	fa802cbd5ef711ef19f1108992d4ce0bfc06f29a92769177173ffde46f0205e8
+03_PHYLOGENETICS/profiles/1_60_-1.nwk	11338	new fit	comparison_tables.py	e6af215dfbb8d261d8c11ba9a2d68e20effb3066c7701773df7279a90f82470c
+03_PHYLOGENETICS/profiles/3_10_-1.nwk	7478	new fit	comparison_tables.py	ec178d87758a3db3da5cb7d35229d116dd072424d2e44f83984dbb895fd4ac05
+03_PHYLOGENETICS/profiles/3_40_-1.nwk	7478	new fit	comparison_tables.py	489e65d6cf68b449903b9c638f627ab837b2067dbc99c9574e76dcc019f007da
+03_PHYLOGENETICS/profiles/3_60_-1.nwk	7478	new fit	comparison_tables.py	5e324f57c06edb6b3df534e01f0eb40640e0d7aa6c7d9e3cf2c7cdf3ce03faca
+03_PHYLOGENETICS/profiles/4_10_-1.nwk	6893	new fit	comparison_tables.py	a216886276e4666db78e5fd3a2f72de90ad74df6777074c8cd776d1cbb756c96
+03_PHYLOGENETICS/profiles/4_40_-1.nwk	6893	new fit	comparison_tables.py	9591ce48ffa9243a0acbfb87a5daf5f173d826da36b0c24aee7fe883c7a88e99
+03_PHYLOGENETICS/profiles/4_60_-1.nwk	6893	new fit	comparison_tables.py	95763a5f2d9ad01999c022ee04b8ee98ee675f5dd3abe32fb6fde6d447970ae7
+03_PHYLOGENETICS/profiles/5_10_-1.nwk	8608	new fit	comparison_tables.py	c9a4a3bd1ce4ad19ad45d5c095ac3f431d2dfcb3aabbf200ebceeb6fff0e44ae
+03_PHYLOGENETICS/profiles/5_40_-1.nwk	8608	new fit	comparison_tables.py	f07de831475f6f36882ea358b05418968be26e1e09336d2d9d85fa0f5b7bfeb9
+03_PHYLOGENETICS/profiles/5_60_-1.nwk	8608	new fit	comparison_tables.py	98f58d0ac9a2339bc0471a4e4b8e4ad36a8df33b277d53d61785b75aee5320a6
 03_PHYLOGENETICS/through_II.nwk	10584	retained EF tree	analysis.py	15a2666d93018f0ff28292617d4030d5f38fcf09b4108378323758ecc5976e8f
-04_RESULTS/ACCELERATION.tsv	2886121	standalone build	analysis.py	3dda0f936ce94eb1478cc70acd5e7f13884963fd0c2bcb94cf89a03b2fc469ed
-04_RESULTS/INVERSE.tsv	260074	standalone build	analysis.py	b5dd7fc013f158404f6d48734ce21288bfb45155a9a4992b6136564242358c46
-04_RESULTS/MASTER_DIVERGENCE_RESULTS.tsv	6632	standalone build	analysis.py	b75371efcc8d76de0dca6b1be082465a949b1d9090cf3898b94fade7eb97c52d
-05_FIGURES/main/Figure1.pdf	25451	standalone build	figures.py	cd6b78fffb3f01aa2e8ef70feedde0d94920fc5bd87689c4e5a7d1a31ea22d79
-05_FIGURES/main/Figure1.png	215947	standalone build	figures.py	3b5a3e29fedadb1822eb77d0e738fbfbde4e1ddf60dbcc8c324c200eb71669d1
-05_FIGURES/main/Figure1.svg	30841	standalone build	figures.py	4f37c943df1484cfd0d73f87fd304e8497e3be78616bd7b752e7aa2fcad0496c
-05_FIGURES/main/Figure1.tiff	418174	standalone build	figures.py	5d31e8f97dabbea85f81d4a5ea9d04f3858fea180b96dd88e344cfea307dfbe7
-05_FIGURES/main/Figure2.pdf	34355	standalone build	figures.py	2b271d4a16d301e426e3a8e994202357274127b7d8855f3e456f19748d818f66
-05_FIGURES/main/Figure2.png	239880	standalone build	figures.py	a34711d14e7ccd9655b1f1633f1994037a1c4006551e4cc3d461360b3f0b3071
-05_FIGURES/main/Figure2.svg	95131	standalone build	figures.py	f5e3c1cccacdba5940340677c61cd93db4d19ec03e9638c88da62bd95a128a1c
-05_FIGURES/main/Figure2.tiff	970470	standalone build	figures.py	f5b1b1e568b300df128bf9e5beeac171a0a9e4532a9959ba5407c38f433f3922
-05_FIGURES/panels/1A.pdf	25101	standalone build	figures.py	08a178f2bef1561d51d3daef904927f0acaea1ce0eb0a676e4ced765ac0962f7
-05_FIGURES/panels/1B.pdf	25244	standalone build	figures.py	244bd4b03b98a5ca3c79966b316f9321382c278f8708f819bb8cae3ebcf0a634
-05_FIGURES/panels/1C.pdf	25160	standalone build	figures.py	387b936eca67b0ae237355172f8d6ebec4f45343d47835af22120172f48144f0
-05_FIGURES/panels/2A.pdf	31991	standalone build	figures.py	664820dfdabb09dfacb124ae9b106e7e311c25f15a8b9dbcd1d66391f54ca5d8
-05_FIGURES/panels/2B.pdf	31830	standalone build	figures.py	3de840ba204949b0a2165cf499ee7cfb8dc9667025aa338578cfad08a84f0099
-05_FIGURES/panels/2C.pdf	31931	standalone build	figures.py	a64b7eacda470a4f852bb7f8879173ccb3f4c4fc1e07937661f6ef5215eae4ab
-05_FIGURES/source_data/1A.tsv	209	standalone build	figures.py	93a2a1418d1a85bad3aa37c13e35c3e51a02f529f8351c9f1e4acaa7b48c800f
-05_FIGURES/source_data/1B.tsv	1244	standalone build	figures.py	f9e384ef2592bbf1d19b02d7914f5897eccae8e123244773168a5e3db4817c6d
-05_FIGURES/source_data/1C.tsv	969	standalone build	figures.py	aa69821536668da35f73958df5ab9f10594a941c8f2983e042c3383bca9d470f
-05_FIGURES/source_data/2A.tsv	13351	standalone build	figures.py	7899210537b96c0c8ff5ab406e410b4d9c98dfc4513daa1a525e24e891733b5e
-05_FIGURES/source_data/2B.tsv	390	standalone build	figures.py	72bd13ac30bb66863b1d437ac93b96a236e00d7b1def237e1854d48b3ee2b1ab
-05_FIGURES/source_data/2Brefs.tsv	1115	standalone build	figures.py	cc013c073b34a6fdb52a9a7557b68cb771c3e5833f13d491d1b1825aa9a5fc4c
-05_FIGURES/source_data/2C.tsv	478	standalone build	figures.py	8c396b502a7efb889bc720b4c40574634ac6db4324855ce6319ac54dca2fdc42
-05_FIGURES/source_data/S1A.tsv	18987	standalone build	figures.py	11b95145084a5fa643c02c67a749e1ce18bf7d96236454b0e3752a9352d9b815
-05_FIGURES/source_data/S1B.tsv	594	standalone build	figures.py	2b19aab0ea8cbb8e7231418e334f4d5035f129144f46ddfae4ad1ba085c32793
-05_FIGURES/source_data/S1C.tsv	915	standalone build	figures.py	40f8241c07ebc4a5fe10ebeaccd583a54ef313ed845bf86223fbf621238c604e
-05_FIGURES/source_data/S1D.tsv	9830	standalone build	figures.py	a5a18d24e863330deae745985f8d348172aaae0072535e62e6f7d0c8dc8261c7
-05_FIGURES/source_data/S2paths.tsv	46584	standalone build	figures.py	01a81ba4089cdfd448c85121ccfc9e0d6b38f2cbf98a2ad84f5df4b423c53686
-05_FIGURES/source_data/S3A.tsv	462	standalone build	figures.py	b14301a4a5ad8861c49aab171e9b315e25092afacf5ac3ee80126fa8ddf8ee6d
-05_FIGURES/source_data/S3B.tsv	4628	standalone build	figures.py	4366314842e2933164b6a520b6bbd43894a452b998e2227d750da07a2c3baa7c
-05_FIGURES/supplementary/FigureS1.pdf	25580	standalone build	figures.py	5b18ec1fe8817f6ad9412afa21c97b099a8bc51421fb1d47184267501ffcce39
-05_FIGURES/supplementary/FigureS1.png	209009	standalone build	figures.py	faea71ad6334bb0d968ace1528f7034d727a3ff2913b6ec3495c0d232f2953fa
-05_FIGURES/supplementary/FigureS2.pdf	64665	standalone build	figures.py	e7a9473f2337874a11416f51a6a7183e5ebbed3b80ef76975058a0905905fefd
-05_FIGURES/supplementary/FigureS2.png	80898	standalone build	figures.py	06c8fdc23c55b44638bb4866f5e3e28a63c24fa3d6e2d3a60089e47d5df60756
-05_FIGURES/supplementary/FigureS3.pdf	28026	standalone build	figures.py	b1bf28b2a1a2ea4eeee2b201049d591637cd54013b0445d4917d560620509d77
-05_FIGURES/supplementary/FigureS3.png	187830	standalone build	figures.py	91043774fabfc024d618730f77af6d7200a3aa7c36ee053bd6e9ad565be3a12e
-06_SUPPLEMENTARY/SUPPLEMENTARY_DATA_DICTIONARY.md	17825	standalone build	analysis.py + supplement.py + claims.py + publication.py	80760a84a7909fa1f9a6098a4c1c4b2e48746227861d9edf4fb33a5abc9d8912
-06_SUPPLEMENTARY/SUPPLEMENTARY_FIGURE_LEGENDS.md	1237	standalone build	analysis.py + supplement.py + claims.py + publication.py	424c0ce0dab34ce8a4f40b626c392d8c4b4749353b1370fff8624dcbaba10b9e
-06_SUPPLEMENTARY/SUPPLEMENTARY_MAPPING.tsv	3293	standalone build	analysis.py + supplement.py + claims.py + publication.py	1f671b75eace89344986c9a00adc60cd762754c748ce909caaf3d87db49454ee
-06_SUPPLEMENTARY/SUPPLEMENTARY_METHODS.md	20172	standalone build	analysis.py + supplement.py + claims.py + publication.py	6dc4c771b14faf9c8afcff83d555ff833784e7bbad443d0cd66daebca1779892
-06_SUPPLEMENTARY/SUPPLEMENTARY_TABLES.xlsx	2595484	standalone build	analysis.py + supplement.py + claims.py + publication.py	9718955466e998c30a0162122f99e5d92a2414cc0cfc9f239514817181675fe3
-06_SUPPLEMENTARY/Supplement.docx	473612	standalone build	analysis.py + supplement.py + claims.py + publication.py	196c5ffb50db19dd815918dd498700e0a556ef8d86a44cc28eab204e0456d23b
-06_SUPPLEMENTARY/Supplement.pdf	571707	standalone build	analysis.py + supplement.py + claims.py + publication.py	7e62e8c24dfe479512cee2444a32d57a18f6ae2e65c897a9b6dcb85e3a49e90e
+04_RESULTS/ACCELERATION.tsv	9568696	standalone build	analysis.py + atlas.py + panel_outputs.py	5819eadf78b5246f5e5a984388e5fb5393c836e8325aa64362442f5d9f9f0c91
+04_RESULTS/COMPARATIVE_MODELS.tsv	43125	standalone build	analysis.py + atlas.py + panel_outputs.py	64e9cc32f06a5c796e290591666be5a69db246b8d8a6d5b0d4c0c705262b3535
+04_RESULTS/INVERSE.tsv	928540	standalone build	analysis.py + atlas.py + panel_outputs.py	caea4cf9d3249453de1a07a59b28eff0564f1c0af0c31563a914b94ee11606e5
+04_RESULTS/MASTER_DIVERGENCE_RESULTS.tsv	12469	standalone build	analysis.py + atlas.py + panel_outputs.py	06f782df9f796c47578feb3a2cec43f12a380a255b91bc14f2d520a579e80b3c
+05_FIGURES/main/Figure1.pdf	38678	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	987e8a010a333d6fa6a1c8038ac944eea6aca1440d05612cc9959c96c61cc469
+05_FIGURES/main/Figure1.png	647034	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	54fcc0df9ef837e967aaeae57988f239419b6252ff1e7a6322ecd442f91f3bf9
+05_FIGURES/main/Figure1.svg	40361	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	086fbd2e2f1eaf5dbf322cb660ab3a7dcd955c65da47a0364aea9c1098e37db2
+05_FIGURES/main/Figure1.tiff	835884	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	19fa23aff9f75cfc23e8f45910d1a4ace4a0952346ba258466a0d809d270add8
+05_FIGURES/main/Figure2.pdf	52534	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	adf986a6990f934d72907090044c4a0adf1db2f724b749caaf4118530e8f7cb8
+05_FIGURES/main/Figure2.png	942682	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	47cb6349642d06ab7ad5b1a58fc71905a6c104527baa265a48c9f8f5cdae5638
+05_FIGURES/main/Figure2.svg	80421	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	f9a8d50fc936a10228ae213bfe393cd6b728370164da5f7eb502aad39530f909
+05_FIGURES/main/Figure2.tiff	1187826	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	0c9383d299a2ba7ac6698e4f0a36c3933956ce85fbe32d513f110c85fdc435e1
+05_FIGURES/panels/1A.pdf	38217	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	cfca9767c526b964e21a5624702538e28882e8ebf6fc3e8fb2793a6b95ac9aa4
+05_FIGURES/panels/1B.pdf	38463	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	98e8f450b7118e6503ba34108520dd9f3f308dd7199e136c414af9bd38fe3675
+05_FIGURES/panels/1C.pdf	38172	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	db4ee680e33700cfd6561f7c22ad7d38eaaecf2d1cedf55772c3bc4859cd99f1
+05_FIGURES/panels/2A.pdf	51661	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	6eac0b44faa29567bbcbb46895a568235a8d6d309f59cdaba0dab52750680422
+05_FIGURES/panels/2B.pdf	50242	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	d500d068127fba6c61997ec5ed17a52200d998e011514f41a342a9aae5a7f7b0
+05_FIGURES/panels/2C.pdf	50828	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	e98061771aac4c38d8aa9b39410ee5e8cee889c67aff78f3bcd186b61de4b377
+05_FIGURES/panels/2D.pdf	50203	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	d65fa05542bf4b0598a82d3eebbae89cf96e3aca1600134d8b4ecc8f5e9ed33f
+05_FIGURES/source_data/1A.tsv	321	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	cbdd39cccc4ea56ae80c72320d624748488235b756458d279b0fdd5f45e86af5
+05_FIGURES/source_data/1B.tsv	1330	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	0a3b825f95b7d5765caf1edf4dd8847041758680879d7e7dc8f0781bf8dedce7
+05_FIGURES/source_data/1C.tsv	5012	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	b1b6d3143ad3860b93a63229d6901c3debf74eba5c93d4d8fca650ae89ddc4af
+05_FIGURES/source_data/2A.tsv	342977	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	5fad216fed104fed573a94e1ff5813df42f27e2bbcdb754a0c910d9f1938f05a
+05_FIGURES/source_data/2B.tsv	939	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	12413f6393ec4216da7194f5ca8e2306a5da8c7cbc755b2ddab6cc4d04a10c82
+05_FIGURES/source_data/2C.tsv	29932	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	f4ec9fa59f43639173f0edf5f9da85b3d4e46ee14bcefe3048097a68669da14f
+05_FIGURES/source_data/2Cevents.tsv	146	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	ea9a5ea38348b2300b26129710109057051a96cc8a74a54d892382c4fd9b6230
+05_FIGURES/source_data/2D.tsv	3073	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	2c425da54ca6710db18afe8c168b74ee232a7806a74321209ea989c8b376bff1
+05_FIGURES/source_data/S1A.tsv	120692	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	91c1a69525eafe8a1f1be35f1a6d09fef146bdfd4f19d0653716e5249de32b44
+05_FIGURES/source_data/S1F.tsv	951	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	0fd6255ba96857046fbd78d6d928cca63b1b16c85c93956c02fc758fa7750d4c
+05_FIGURES/source_data/S2paths.tsv	46584	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	01a81ba4089cdfd448c85121ccfc9e0d6b38f2cbf98a2ad84f5df4b423c53686
+05_FIGURES/source_data/S3A.tsv	462	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	b14301a4a5ad8861c49aab171e9b315e25092afacf5ac3ee80126fa8ddf8ee6d
+05_FIGURES/source_data/S3B.tsv	1089	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	deab5badfe3cf3c06f78877f9602e7fc7f6f64eae9052aaa71358eb5e3258aa7
+05_FIGURES/source_data/S4A.tsv	761	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	32985985b1ab84f9e1f1b460e5a8bb793637d024b416eb9ede46d2fbfd7ee33e
+05_FIGURES/source_data/S4B.tsv	11345	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	27dc644d45e425f77bd543cf1eaabf7d392a433e468ddd29c11a8d98fdc264cf
+05_FIGURES/source_data/S5ABC.tsv	43479	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	f52e66c23bae08f4f7fd9799e4b55299ff7fdb66c3e9eb97407777a5c69ea38f
+05_FIGURES/source_data/S5D.tsv	1232	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	b0a393085b36cd220864d5aefcfa7b1469ca3e2c66217913c21751cb2e747e0e
+05_FIGURES/source_data/S6A.tsv	52538	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	ddcd7ac2c911a4cf828302ac01aa66ae478fa7dff2f496e9caa58ed50cf8bac2
+05_FIGURES/source_data/S6B.tsv	14830	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	ab7d3f917799d46824c526e75bc6d86e253537c9076cf34c5f9cf82419854632
+05_FIGURES/source_data/S6C.tsv	3630	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	53ce1b6f6bd25bfa29cade4a365813008f3a326853dbb6c217ed7ad6b0754868
+05_FIGURES/source_data/S6D.tsv	7997	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	d12718a0ddbfed2ef99474a9a3b1de44bb2885c19cd161074de7ed24ba2c6381
+05_FIGURES/source_data/S7A.tsv	25979	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	0b798808d922f46a0e8a607fda07332efbcfa7f32c6f35de45f6df4f4052a40f
+05_FIGURES/source_data/S7B.tsv	54545	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	87549b65da5969fc74054079e5620d6aa5f580c00d157ce8131979682e41959f
+05_FIGURES/source_data/S7C.tsv	882	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	f2eb6d2ca723be9b7953c091bac4a6cc30f704368c78dc4ba193cad1c13fdfae
+05_FIGURES/source_data/S7D.tsv	1247	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	8d7bba72b48fbcb9dfac42ac5027aca8b400652c255b35f355c957010b5e0c6e
+05_FIGURES/supplementary/FigureS1.pdf	34382	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	79d81ff4bea8ca1bd6ca4c1ded34ed1c087345db72d953f7b37c26fc571a276c
+05_FIGURES/supplementary/FigureS1.png	429337	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	bf2f0474ef81cf6aee3c8906723a9b3e0ee1a32834ac161e90dc5744fa8c5aa3
+05_FIGURES/supplementary/FigureS2.pdf	66763	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	cd261302400dd56aa38cc714a3bd015cb83c808ded3f90e55c02e6fe5fd84d8b
+05_FIGURES/supplementary/FigureS2.png	82707	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	d99d61fd7081eda7fe1ca4f0c5d71e4d5cfbd8ec28d9df916381e382dd877476
+05_FIGURES/supplementary/FigureS3.pdf	27015	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	7bbbe3e9cccbbc12fcbf6dd11d016e219a730d72b03e19f97d2fe9c784429441
+05_FIGURES/supplementary/FigureS3.png	131848	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	0c11f779173d10b38d3ae8524f1b5020f394ee4be6cdb84a0101c9634a194422
+05_FIGURES/supplementary/FigureS4.pdf	38021	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	6797612df9b9a622724a7a9a1c1ee65633bccd3a1b804b4ab4a3ae58bf78e623
+05_FIGURES/supplementary/FigureS4.png	348749	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	63a61198eb89f300d916824631961595e11c7d94440e725b26299470cd99ff18
+05_FIGURES/supplementary/FigureS5.pdf	31952	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	078af9fb79be59de09621c060ea6246f8a26978e03791cb0d9fb5e1390a258a8
+05_FIGURES/supplementary/FigureS5.png	374429	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	7134ca4947d42a4f52b9bfda0b588fe06b4473568d75978c21f4ebb8eac48340
+05_FIGURES/supplementary/FigureS6.pdf	41971	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	85b1ea30e3a4ac07882651f33b57f13520e9595a4f18c1a3ab03929a0dae8b43
+05_FIGURES/supplementary/FigureS6.png	556702	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	9d114d07c673c13a08fbc29e3af04b67ada27a410f631841240b0531944dbe4e
+05_FIGURES/supplementary/FigureS7.pdf	31204	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	f1cb39e861831fc12bc49b099573471db7c474f0469babaea54585bc82937885
+05_FIGURES/supplementary/FigureS7.png	290006	standalone build	publish_figures.py + artwork.py + extra_plates.py + figures.py	7724062e35317c472883b7644c3b26bbad2c48fdc8c7c490f08822202a1d1baa
+06_SUPPLEMENTARY/SUPPLEMENTARY_DATA_DICTIONARY.md	42613	standalone build	analysis.py + supplement.py + claims.py + publication.py	5ce50e2431eb0fffe0102df74333f5a64e0ef2b1af6764364f4028cd83bb920f
+06_SUPPLEMENTARY/SUPPLEMENTARY_FIGURE_LEGENDS.md	3025	standalone build	analysis.py + supplement.py + claims.py + publication.py	dfa37c9d4264bddc270ce5f4705142c000bc2d8e1d60a5dae38a8038152f5ebf
+06_SUPPLEMENTARY/SUPPLEMENTARY_MAPPING.tsv	3746	standalone build	analysis.py + supplement.py + claims.py + publication.py	26d9a25144f50f7f492d6c95c2266d6a2ab5588ad386ad1a2a49e6c3d3b9d88c
+06_SUPPLEMENTARY/SUPPLEMENTARY_METHODS.md	23941	standalone build	analysis.py + supplement.py + claims.py + publication.py	535e6e3bcff4df92e109b9fe58b318bffbe4fdee2646439f24e14cfaf89af851
+06_SUPPLEMENTARY/SUPPLEMENTARY_TABLES.xlsx	18783214	standalone build	analysis.py + supplement.py + claims.py + publication.py	088f975fb84ab6eaf42ebde6248ba3fa8834c0c4b81ca79cf89938bf4d8906db
+06_SUPPLEMENTARY/Supplement.docx	2066939	standalone build	analysis.py + supplement.py + claims.py + publication.py	19ad45496b496330e1bd3d498a5099c90bcde650696c15f02987520878de1268
+06_SUPPLEMENTARY/Supplement.pdf	1618426	standalone build	analysis.py + supplement.py + claims.py + publication.py	437fb0305828a88a169e21753940c59af3ac594b5cc0301ea85f0a77dbefa10d
 06_SUPPLEMENTARY/tables/S01.tsv	683	standalone build	analysis.py + supplement.py + claims.py + publication.py	e2eb2d9dd9e3863a042e088e969337d5c4a68fddafcb0f508e66304bdfb63757
 06_SUPPLEMENTARY/tables/S02.tsv	57121	standalone build	analysis.py + supplement.py + claims.py + publication.py	ac9aaafefc6a7a989b31033a1d46d5b37c827be216b6f6bc33804c813731f09a
 06_SUPPLEMENTARY/tables/S03.tsv	33796	standalone build	analysis.py + supplement.py + claims.py + publication.py	03aab5b44cb366b45230528ab984e30cf16e1e017073eedd1aeafe2da3f8fbb8
 06_SUPPLEMENTARY/tables/S04.tsv	2918	standalone build	analysis.py + supplement.py + claims.py + publication.py	7ed4ee09b9cc245be2306c24cbab7a368ac768856bf507e1ded7ba0ec9225fe8
-06_SUPPLEMENTARY/tables/S05.tsv	6632	standalone build	analysis.py + supplement.py + claims.py + publication.py	b75371efcc8d76de0dca6b1be082465a949b1d9090cf3898b94fade7eb97c52d
+06_SUPPLEMENTARY/tables/S05.tsv	12469	standalone build	analysis.py + supplement.py + claims.py + publication.py	06f782df9f796c47578feb3a2cec43f12a380a255b91bc14f2d520a579e80b3c
 06_SUPPLEMENTARY/tables/S06.tsv	1304	standalone build	analysis.py + supplement.py + claims.py + publication.py	29fa07529f3f68ff7addee9a32f3fc18241897b56e93656243cbd7fe0ae66f6a
 06_SUPPLEMENTARY/tables/S07.tsv	1014	standalone build	analysis.py + supplement.py + claims.py + publication.py	613582a232acea9ba4158f6a6becb0849ef0d60b4efa5f9da78ca453b51eecea
 06_SUPPLEMENTARY/tables/S08.tsv	511	standalone build	analysis.py + supplement.py + claims.py + publication.py	e31419febbb15ee360fa7779bc7bae579c97ed02e23643c885d75fa536cd672c
@@ -134,9 +250,9 @@ file	bytes	stage	operation	sha256
 06_SUPPLEMENTARY/tables/S10.tsv	1429	standalone build	analysis.py + supplement.py + claims.py + publication.py	cbe304e06a6105f97664a33f22177090d699b5826397b0063a527dc2b1572d40
 06_SUPPLEMENTARY/tables/S11.tsv	678	standalone build	analysis.py + supplement.py + claims.py + publication.py	de1d35b84a5a1a0b6cd314bb35472d8279639aa0e158dcf201deca73d9cd90e6
 06_SUPPLEMENTARY/tables/S12.tsv	8187	standalone build	analysis.py + supplement.py + claims.py + publication.py	00f24087adf2666fb92b61da2b4553f61a4c53a6118f5b1213a87e53a8cd85f1
-06_SUPPLEMENTARY/tables/S13.tsv	2886121	standalone build	analysis.py + supplement.py + claims.py + publication.py	3dda0f936ce94eb1478cc70acd5e7f13884963fd0c2bcb94cf89a03b2fc469ed
-06_SUPPLEMENTARY/tables/S14.tsv	260074	standalone build	analysis.py + supplement.py + claims.py + publication.py	b5dd7fc013f158404f6d48734ce21288bfb45155a9a4992b6136564242358c46
-06_SUPPLEMENTARY/tables/S15.tsv	1115	standalone build	analysis.py + supplement.py + claims.py + publication.py	cc013c073b34a6fdb52a9a7557b68cb771c3e5833f13d491d1b1825aa9a5fc4c
+06_SUPPLEMENTARY/tables/S13.tsv	9568696	standalone build	analysis.py + supplement.py + claims.py + publication.py	5819eadf78b5246f5e5a984388e5fb5393c836e8325aa64362442f5d9f9f0c91
+06_SUPPLEMENTARY/tables/S14.tsv	928540	standalone build	analysis.py + supplement.py + claims.py + publication.py	caea4cf9d3249453de1a07a59b28eff0564f1c0af0c31563a914b94ee11606e5
+06_SUPPLEMENTARY/tables/S15.tsv	3836	standalone build	analysis.py + supplement.py + claims.py + publication.py	98f86bdefeb5314d0490aa4bd0d64419956f81c9914239fa3a653b4bded5048c
 06_SUPPLEMENTARY/tables/S16.tsv	496	standalone build	analysis.py + supplement.py + claims.py + publication.py	83a311acf2c20fdf328f23cd50edcf9123e143fba2d35f4d24b00ddddf79bb29
 06_SUPPLEMENTARY/tables/S17.tsv	1479	standalone build	analysis.py + supplement.py + claims.py + publication.py	c22299d23c52380f00bfaac5e1a38ba46cff326a51110915310395ebb7451ac8
 06_SUPPLEMENTARY/tables/S18.tsv	128751	standalone build	analysis.py + supplement.py + claims.py + publication.py	4b5282f61d5a81f74fdc99db831bb588768ee764fe2da0500e4dd4c2792f411b
@@ -150,20 +266,41 @@ file	bytes	stage	operation	sha256
 06_SUPPLEMENTARY/tables/S26.tsv	54545	standalone build	analysis.py + supplement.py + claims.py + publication.py	87549b65da5969fc74054079e5620d6aa5f580c00d157ce8131979682e41959f
 06_SUPPLEMENTARY/tables/S27.tsv	29546	standalone build	analysis.py + supplement.py + claims.py + publication.py	c7579272b64e38fb7e10e501625e4f7cee4f6b90f4fe7e8c3e5a99dd4a9dece0
 06_SUPPLEMENTARY/tables/S28.tsv	10798	standalone build	analysis.py + supplement.py + claims.py + publication.py	6e3ccc1572d2cc69e80a22883f0b652579c9dff8f695c33161421d08cdacfc5a
-06_SUPPLEMENTARY/tables/S29.tsv	553	standalone build	analysis.py + supplement.py + claims.py + publication.py	ef5863e7cf7f1b80c8f88fc961ecba3ff292d47ec9f942e8c8cb4ddfeb7811b9
-07_MANUSCRIPT/ABSTRACT.md	1194	standalone build	publication.py	41316bd3312bbe2de446d1909e3d863a549090ddb79fa8cc7c41151282a0fa3c
-07_MANUSCRIPT/Article.docx	461361	standalone build	publication.py	f15678b335a0b470ca3e4fdf55d7874641363cca41aca13dca4821a4857a73c4
-07_MANUSCRIPT/Article.pdf	335973	standalone build	publication.py	d8081dc8391df3b5b957e3c61b1b740405f7fa2f4b944e568e75db41298d10e3
-07_MANUSCRIPT/COVER_LETTER.md	1924	standalone build	publication.py	46951aa5cb3c3dd6b7511f42ff8d09c0b0c9cb3074230acd9455ff3df5d9dd87
-07_MANUSCRIPT/Cover.docx	37721	standalone build	publication.py	b478f32667ea8146936d826a3a3b2f8459b38ed6d9024a69e5002b11d7378756
-07_MANUSCRIPT/Cover.pdf	18244	standalone build	publication.py	7eaa179aef65f7f60cba85a0c31ac923cdff030177ea4a542ee7e603ae31188b
+06_SUPPLEMENTARY/tables/S29.tsv	664	standalone build	analysis.py + supplement.py + claims.py + publication.py	d169949797a73c2b088ea9d24fa3658cf92a3974d427c3b216db34c4172b58df
+06_SUPPLEMENTARY/tables/S30.tsv	132755	standalone build	analysis.py + supplement.py + claims.py + publication.py	8b59de2d1f0cb5239268cb7633f440420fd71536e46f3f5321c08e52643bec8d
+06_SUPPLEMENTARY/tables/S31.tsv	507259	standalone build	analysis.py + supplement.py + claims.py + publication.py	a3225450c3609fbb6c9989703b1d9d705ab2ed64f5ff9c3be19dc9d76fb225d2
+06_SUPPLEMENTARY/tables/S32.tsv	120701	standalone build	analysis.py + supplement.py + claims.py + publication.py	4232f507570f8100bb42ee87eb79ba2846b609e75cff0accc8ce7543cc3ce7dc
+06_SUPPLEMENTARY/tables/S33.tsv	43125	standalone build	analysis.py + supplement.py + claims.py + publication.py	64e9cc32f06a5c796e290591666be5a69db246b8d8a6d5b0d4c0c705262b3535
+06_SUPPLEMENTARY/tables/S34.tsv	173530	standalone build	analysis.py + supplement.py + claims.py + publication.py	149253a50cdedd7910c893c820dadf8543fcffed890d9009f4f1d3a6ae9dc108
+06_SUPPLEMENTARY/tables/S35.tsv	17792530	standalone build	analysis.py + supplement.py + claims.py + publication.py	3032176773174094c677143f6d32c0f95b052bf7783ecfe3fb983ed7f0ff7a6e
+06_SUPPLEMENTARY/tables/S36.tsv	5103	standalone build	analysis.py + supplement.py + claims.py + publication.py	243e519014dac187e89a0be2950d1e82028cebd9df478a2ff6e0d67a2f6479bd
+06_SUPPLEMENTARY/tables/S37.tsv	11723	standalone build	analysis.py + supplement.py + claims.py + publication.py	fcde19b44c58218bc6b9806b41090c5478c47b2913354098fd84775a93c96a82
+06_SUPPLEMENTARY/tables/S38.tsv	4251	standalone build	analysis.py + supplement.py + claims.py + publication.py	bff68e0c2137750ed1dbf79224ddb541495023f90368b52cdb109d35551b83f4
+06_SUPPLEMENTARY/tables/S39.tsv	26001	standalone build	analysis.py + supplement.py + claims.py + publication.py	cff482c277f62cfdec2ff236bbf11c698beed24e608efcab8e14b82bbf378c82
+06_SUPPLEMENTARY/tables/S40.tsv	1494	standalone build	analysis.py + supplement.py + claims.py + publication.py	aa2de10337f575af66c90a7d47b497742175d31c62c6e3203d5ceb91fc876ed1
+06_SUPPLEMENTARY/tables/S41.tsv	875	standalone build	analysis.py + supplement.py + claims.py + publication.py	a4ff5178f6e74b62138f74835ff82269e7e02de9dae932c921fd76f902f78ee7
+06_SUPPLEMENTARY/tables/S42.tsv	648	standalone build	analysis.py + supplement.py + claims.py + publication.py	cbc3e8e931d62f5b4077c2a73f685a6ff6ac7dd73d330b7c6774c956e0929dd3
+06_SUPPLEMENTARY/tables/S43.tsv	2113	standalone build	analysis.py + supplement.py + claims.py + publication.py	50b141716d67bdc3709dfe714d48a6ec8ca1b075b7bc798f1859c014d3037464
+06_SUPPLEMENTARY/tables/S44.tsv	6098	standalone build	analysis.py + supplement.py + claims.py + publication.py	5f6cb82608a7c1232e44913d0420859f8ac84d2c20fb6f7c787a2ba9d3875da0
+06_SUPPLEMENTARY/tables/S45.tsv	4192	standalone build	analysis.py + supplement.py + claims.py + publication.py	1d9a42c0fce3c4b2fd6a7c585011d3889b545a1c586374a13dd2baf1f179c2dd
+06_SUPPLEMENTARY/tables/S46.tsv	4865	standalone build	analysis.py + supplement.py + claims.py + publication.py	4bc79371021515c75f4b3af0273cd40e4b6635eb00846c74ad369f125b6827cf
+06_SUPPLEMENTARY/tables/S47.tsv	25719	standalone build	analysis.py + supplement.py + claims.py + publication.py	48e176476cba81230d5539931e90794ae21a9d9cc7917af6b4f5fb616a72eed4
+06_SUPPLEMENTARY/tables/S48.tsv	5267	standalone build	analysis.py + supplement.py + claims.py + publication.py	c78e1cba1bc87643dd9337416a8a8c9d79f481863ce02b59b99fb3e1a577c2a9
+06_SUPPLEMENTARY/tables/S49.tsv	1794	standalone build	analysis.py + supplement.py + claims.py + publication.py	56fced0d904aa7bbb9979692232d7976bab61d65388e03ee11d5cb1353c3dbe9
+07_MANUSCRIPT/ABSTRACT.md	1097	standalone build	publication.py	60d62f56a195a77fa65c2eb6b0a736bf71a716c15f4c2b58a67e87a2731b25d6
+07_MANUSCRIPT/Article.docx	1476074	standalone build	publication.py	f0c63d14c949e02d03aed996970b4df574046902271405e19c6a4b37116c7de6
+07_MANUSCRIPT/Article.pdf	720248	standalone build	publication.py	01322aeb1fcec3064f685e5be6c593787018a2df4565d699f6e5145eab2dfa5d
+07_MANUSCRIPT/COVER_LETTER.md	1947	standalone build	publication.py	5ee833d5bac191a14d50f0f4a05f36a1ed5e412f3ff9e677c7ef31bdf3e7d840
+07_MANUSCRIPT/Cover.docx	37735	standalone build	publication.py	71bad829318c40d4240e24cb33f44aef61075cb6b2185d588dacb10c8936c79b
+07_MANUSCRIPT/Cover.pdf	18476	standalone build	publication.py	96aef545957faafc4ce7bd934e5f5c676b880577b1ba0778f08b41ff4944b7a1
 07_MANUSCRIPT/DATA_AVAILABILITY.md	958	standalone build	publication.py	d171f89acb5a3d4fc271d6b51b31abfff4e500944e09dafc23aad67f6b630821
-07_MANUSCRIPT/FIGURE_LEGENDS.md	1504	standalone build	publication.py	60f338538ad3b3129d4a877164c3d166a483433aa9980f30183307372cd88b66
-07_MANUSCRIPT/MAIN_MANUSCRIPT.md	19306	standalone build	publication.py	4c22712c940f2c36daf26c93beb6c7cda9cfb19806298a486f550bb68068712f
-07_MANUSCRIPT/REFERENCES.bib	5459	standalone build	publication.py	7ac5b3324056d84be0eb1dfffdce3a910ded8173e55cfe2a572a3db2947a3346
+07_MANUSCRIPT/FIGURE_LEGENDS.md	1608	standalone build	publication.py	ffd35c3cb7d3c84cee1f1b7a8f1330da08aa36a6beba5226d4317b8302783c8e
+07_MANUSCRIPT/MAIN_MANUSCRIPT.md	20965	standalone build	publication.py	5eedb64d15f503cb83f65c3160e995d69b8018ae1c4273cb7ac241536cd173b2
+07_MANUSCRIPT/REFERENCES.bib	5842	standalone build	publication.py	8034164ce55af8e1740c54a25dcef4404c8c869da486cc54dcde02e1a3c50005
 07_MANUSCRIPT/SUBMISSION_CHECKLIST.md	1839	standalone build	publication.py	c67a9f6b3473c161164563316feaede16ba2d7b15fba506d505deaa9ad3bda09
+07_MANUSCRIPT/WRITING_NOTES.md	1595	standalone build	publication.py	58c0d081213e08d73fe2fa4e5ca1393ecfcf51baec2de1f2814be8ed697b08e5
 CITATION.cff	301	standalone build	author package	8e580f1944bff6b68ac49a9aa9e92b3824ea95517f391c801876e35e87d9e3fa
 LICENSE	1086	standalone build	author package	cb8148eeb7912917c077a2f3c7eaa253be39b9a5cb346c69ee9fae9b9447f447
-Makefile	892	standalone build	author package	d170ac7c83214be1ecf23d4c90e681fdcd9eca992da3229f1df163e3f651f618
+Makefile	1006	standalone build	author package	0d55b667ce7ac08aa06d846fa889cca0e10932c326771711c49f09f678664c29
 environment.yml	148	standalone build	author package	b6cfbef246f0ab45618f0e87acf442b205d0f88b670e4d8345ee8649b45d9993
 requirements.txt	125	standalone build	author package	53dbde5e7750319ceae7e571960cd0b7074e21baf62c1f8a3e538f32cf7295c7

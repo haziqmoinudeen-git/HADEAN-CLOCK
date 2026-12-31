@@ -8,7 +8,7 @@ validate: results
 	python validate.py
 	sha256sum -c --quiet 08_REPRODUCIBILITY/INPUTS.sha256
 figures: results
-	python figures.py
+	python publish_figures.py
 supplement: results
 	python supplement.py
 	python claims.py
@@ -22,3 +22,9 @@ verify:
 	sha256sum -c --quiet 08_REPRODUCIBILITY/FINAL.sha256
 release: all
 	python package.py
+
+.PHONY: site-check audit-grid
+site-check:
+	python exact_prediction.py
+audit-grid:
+	python check_grids.py

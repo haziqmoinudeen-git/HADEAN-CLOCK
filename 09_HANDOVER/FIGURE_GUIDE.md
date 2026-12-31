@@ -1,9 +1,20 @@
-# Figure guide
+# Reading the two plates
 
-The article embeds the two compositions after its references. Source exports under 05_FIGURES/source_data carry the figure number and panel letter. Figure 1A is an arbitrary drawing in diagram coordinates. E and the pooled mean are the measured quantities. In panel B read the LG dots from S5 with conditional percentiles in S9 and S22. In panel C read upwards from LG on the shared tree, then compare the prediction improvement in Figure S1C. Only LG has matched uncertainty in this panel. See S3–S11 and S21.
+The source for each panel is 05_FIGURES/source_data/<number><capital letter>.tsv. Main PDF, SVG, PNG and TIFF versions sit in 05_FIGURES/main and the seven panel PDFs in panels. artwork.py uses the earlier 180 mm sans-serif layout, teal estimates, slate references and ochre thresholds.
 
-Figure 2A maps the immediate-duplication model. The star uses 4360/4200 and the grid covers only regularly spaced starting dates. Figure 2B uses the separate 4330 Ma stress test, with scenario dates as y labels. The purple category has heterogeneous units. Only the first two points directly compare protein distances from a common split across lineages. Figure 2C transforms one fixed ratio for the seven stated assumptions. Subtract the y ordinate from the permissible window to read remaining slack. S13–S15 and S29 give the exact calculations.
+## Figure 1
 
-Figure S1A isolates sampling variation. S1B compares original and filtered positions. S1C reports predictive gains with shared folds. S1D highlights sharp curvature as delay approaches the horizon. Figure S2 exposes the actual five reference trees with copy labels in Newick and midpoint orientation for plotting. Figure S3A shows family ordering after filtering or reoptimising. S3B identifies which delays remain compatible across the age grid. See supplementary legends and claim mapping for input links.
+- a. The bracket spans the whole inter-copy edge. Either allocation to daughters gives E/2 on average. The unscaled descendant paths identify the observations pooled in S5. See S2 and S44.
+- b. Filled diamonds show the predictive winners, open circles the fitted LG reference. Horizontal lines span the middle 95% of joint edge and path-scale fits. The logarithmic axis resolves the four smaller systems and the equality line. S33, S35–37 and S43 give inputs.
+- c. Each column uses the same profile count across families. Shading picks the winner. Signed changes compare common C60 with LG in percentage points. See S1 and S33. A linear comparison with separate trend strips compressed the shorter intervals and made exact model comparisons harder.
 
-Use the PDFs for typesetting at about 180 mm, SVG for editing, PNG for previews and TIFF for raster submission. Panel PDFs are under panels. Every output comes from figures.py using the stored JSON, reference arrays and trees. The script uses the noninteractive Agg backend when invoked through Make.
+## Figure 2
+
+- a. Each line evaluates the forward equation at a 4330 Ma start with zero delay. The EF band and aligned table show the selected conditional percentiles. S45 gives sampled scenarios. Ages between grid points are analytical evaluations.
+- b. At LUCA 4200 Ma the ochre portion uses time before EF can duplicate. Teal represents the remaining time. The same R underlies all rows. S13 includes infeasible windows.
+- c. For EF the age is 4200 + 4200R/a Ma. The extra 2Cevents file records Earth, RNA scenario and illustrative intersections. See S29 and S46. An alternative scenario matrix and duration dots obscured where the duplication crossed Earth formation.
+- d. S15 gives sources and durations. The final contrast is a lower bound. The row separates protein-specific episodes from the inverse curve, avoiding an implied universal cap.
+
+## Supplement
+
+The supplementary legends describe every subpanel. S1 compares partition scores (tables 30–33), S2 the five trees (5 and 44), S3 sampling and structure (4, 21, 25), S4 paired percentages and endpoint convergence (35–37), S5 component distances and weights (33 and 47), S6 alternative ages, rates and delays (13–14), S7 paired controls and sensitivity (39, 40, 42, 43 and 48). Use the matching S-prefixed panel records under source_data. Supplementary trees use the Newicks directly.

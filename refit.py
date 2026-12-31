@@ -17,6 +17,7 @@ def fit(item):
         if tip.name not in sequences:
             tree.prune(tip)
     Phylo.write(tree,base/'tree','newick',plain=True)
+    if "--prepare" in __import__("sys").argv: return
     flags=['-te','tree']
     if i==2:
         Path(base/'tree').write_bytes(Path('03_PHYLOGENETICS/fixed').read_bytes())
